@@ -8,7 +8,6 @@ import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { ServicesPage } from './pages/ServicesPage';
 import { GlobalClientsPage } from './pages/GlobalClientsPage';
-import { ExpertsPage } from './pages/ExpertsPage';
 import { IndustriesPage } from './pages/IndustriesPage';
 import { WhyChooseUsPage } from './pages/WhyChooseUsPage';
 import { TestimonialsPage } from './pages/TestimonialsPage';
@@ -45,8 +44,8 @@ export function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/services" element={<ServicesPage />} />
             <Route path="/global-clients" element={<GlobalClientsPage />} />
-            <Route path="/consultants" element={<ExpertsPage />} />
-            <Route path="/experts" element={<Navigate to="/consultants" replace />} />
+            <Route path="/consultants" element={<Navigate to="/why-choose-us" replace />} />
+            <Route path="/experts" element={<Navigate to="/why-choose-us" replace />} />
             <Route path="/industries" element={<IndustriesPage />} />
             <Route path="/why-choose-us" element={<WhyChooseUsPage />} />
             <Route path="/testimonials" element={<TestimonialsPage />} />

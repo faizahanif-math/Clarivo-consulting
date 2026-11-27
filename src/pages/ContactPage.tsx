@@ -108,7 +108,7 @@ export function ContactPage() {
 
                   <div className="rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-2.5">
                     <p className="text-[11.5px] font-medium text-[#64748B]">
-                      Audit &amp; Tax Advisory
+                      Tax &amp; Audit Advisory Desk
                     </p>
                     <a
                       href={`mailto:${siteConfig.email.advisory}`}
@@ -120,13 +120,13 @@ export function ContactPage() {
 
                   <div className="rounded-lg border border-slate-200 bg-[#F8FAFC] px-4 py-2.5">
                     <p className="text-[11.5px] font-medium text-[#64748B]">
-                      Digital &amp; Operations Lead
+                      International Client Desk
                     </p>
                     <a
-                      href={`mailto:${siteConfig.email.digital}`}
+                      href={`mailto:${siteConfig.email.international}`}
                       className="font-semibold text-[#0F172A] hover:text-[#059669] break-all"
                     >
-                      {siteConfig.email.digital}
+                      {siteConfig.email.international}
                     </a>
                   </div>
                 </div>

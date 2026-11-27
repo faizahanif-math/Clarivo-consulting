@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
-import { LinkedInIcon } from './LinkedInIcon';
+import { Globe, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 import { siteConfig } from '../data/siteConfig';
 import { servicesData } from '../data/services';
@@ -37,11 +36,6 @@ export function Footer() {
               <li>
                 <Link to="/about" className="text-slate-400 transition-colors hover:text-white">
                   About Us
-                </Link>
-              </li>
-              <li>
-                <Link to="/consultants" className="text-slate-400 transition-colors hover:text-white">
-                  Accountants &amp; Consultants
                 </Link>
               </li>
               <li>
@@ -170,18 +164,9 @@ export function Footer() {
 
             <div>
               <h3 className="text-[13px] font-semibold uppercase tracking-wider text-white mb-4 font-['Inter']">
-                Social Media
+                Connect
               </h3>
               <div className="flex items-center gap-3">
-                <a
-                  href={siteConfig.social.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="Clarivo Consulting LinkedIn"
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-700 bg-slate-800/70 text-slate-300 transition-colors hover:border-[#14B8A6] hover:text-white"
-                >
-                  <LinkedInIcon className="h-4 w-4" />
-                </a>
                 <a
                   href={siteConfig.social.whatsapp}
                   target="_blank"
@@ -191,6 +176,13 @@ export function Footer() {
                 >
                   <MessageCircle className="h-4 w-4" />
                 </a>
+                <Link
+                  to="/global-clients"
+                  aria-label="Clarivo Consulting Global Clients"
+                  className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-700 bg-slate-800/70 text-slate-300 transition-colors hover:border-[#14B8A6] hover:text-white"
+                >
+                  <Globe className="h-4 w-4" />
+                </Link>
                 <Link
                   to="/contact"
                   aria-label="Contact Clarivo Consulting"

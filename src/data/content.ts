@@ -48,42 +48,69 @@ export const statsData = [
   { value: 100, suffix: '%', label: 'Confidential Data Governance' },
 ];
 
+export const whyChooseClarivoIntro =
+  'Clarivo Consulting is backed by a team of experienced accounting, taxation, compliance, and technology professionals dedicated to delivering accurate, reliable, and confidential financial solutions for individuals and businesses.';
+
 export const whyChooseUsData = [
   {
-    title: 'Professional Team',
+    title: 'Qualified Accounting Professionals',
     description:
-      'Qualified accounting professionals, tax & compliance specialists, technology leads, and business analytics experts collaborating on your engagement.',
-    icon: 'Award' as const,
+      'Experienced accounting specialists delivering IFRS-aligned financial statements, structured reconciliations, and disciplined ledger governance.',
+    icon: 'Calculator' as const,
   },
   {
-    title: 'Reliable Services',
+    title: 'Tax & Compliance Experts',
     description:
-      'Disciplined month-end closes, structured audit working papers, and consistent regulatory accuracy you can depend on year-round.',
-    icon: 'BadgeCheck' as const,
+      'Dedicated tax and regulatory specialists managing domestic and cross-border filings, VAT/sales tax compliance, and statutory governance.',
+    icon: 'Scale' as const,
   },
   {
-    title: 'Confidential Client Information',
+    title: 'Technology-Driven Solutions',
     description:
-      'Strict non-disclosure protocols and controlled cloud access safeguarding sensitive tax, payroll, banking, and corporate records.',
-    icon: 'Lock' as const,
-  },
-  {
-    title: 'Technology Driven Solutions',
-    description:
-      'Modern cloud accounting platforms, digital document pipelines, and executive analytics dashboards built for remote efficiency.',
+      'Modern cloud accounting platforms, digital documentation workflows, and automated reporting built for seamless remote execution.',
     icon: 'Cpu' as const,
   },
   {
-    title: 'Timely Compliance',
+    title: 'Confidential & Secure Services',
     description:
-      'Proactive statutory calendars and deadline tracking so tax returns, VAT schedules, and corporate filings are submitted well on time.',
-    icon: 'Zap' as const,
+      'Strict non-disclosure protocols and controlled access safeguarding sensitive tax, payroll, banking, and corporate records.',
+    icon: 'Lock' as const,
   },
   {
-    title: 'International Support',
+    title: 'Client-Centric Approach',
     description:
-      'Seamless cross-border consulting and remote accounting teams serving clients across Pakistan, the GCC, the UK, and the USA.',
+      'Tailored advisory engagements structured around your industry, entity structure, and operational priorities.',
+    icon: 'Users' as const,
+  },
+  {
+    title: 'Timely & Accurate Reporting',
+    description:
+      'Proactive statutory calendars and multi-level reviews ensuring error-free monthly closes and on-time submissions.',
+    icon: 'BadgeCheck' as const,
+  },
+  {
+    title: 'Local & International Business Support',
+    description:
+      'Cross-border accounting, bookkeeping, and financial advisory supporting enterprises across Pakistan, the GCC, the UK, and the USA.',
     icon: 'Globe' as const,
+  },
+  {
+    title: 'Professional Advisory Services',
+    description:
+      'Strategic financial planning, Virtual CFO guidance, feasibility modeling, and internal control assessments for sustainable growth.',
+    icon: 'Briefcase' as const,
+  },
+  {
+    title: 'Transparent Communication',
+    description:
+      'Clear engagement scopes, upfront fee structures, and responsive updates at every stage of your financial cycle.',
+    icon: 'FileText' as const,
+  },
+  {
+    title: 'Reliable Long-Term Partnership',
+    description:
+      'Consistent year-round governance built to support your organization from initial registration through multi-market expansion.',
+    icon: 'ShieldCheck' as const,
   },
 ];
 
@@ -423,7 +450,7 @@ export const blogArticles: BlogArticle[] = [
       'Revenue expansion without working-capital visibility frequently creates liquidity pressure even for profitable firms.',
       'Virtual CFO oversight bridges the gap between day-to-day bookkeeping and executive strategy—delivering rolling cash-flow projections, budget variance reviews, and KPI dashboards that guide capital allocation.',
     ],
-    author: 'Faiza Hanif & Laiba Hanif',
+    author: 'Clarivo Advisory & Analytics Practice',
   },
   {
     id: 'secp-smc-vs-pvt',

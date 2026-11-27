@@ -8,7 +8,7 @@ const primaryNav = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },
   { label: 'Services', to: '/services' },
-  { label: 'Consultants', to: '/consultants' },
+  { label: 'Why Choose Us', to: '/why-choose-us' },
   { label: 'FAQ', to: '/faq' },
   { label: 'Contact', to: '/contact' },
 ];

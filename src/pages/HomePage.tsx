@@ -12,9 +12,9 @@ import {
 import { SEOHead } from '../components/SEOHead';
 import { HeroIllustration } from '../components/HeroIllustration';
 import { GlobalClientsSection } from '../components/GlobalClientsSection';
+import { WhyChooseClarivoSection } from '../components/WhyChooseClarivoSection';
 import { DynamicIcon } from '../components/ServiceIcon';
 import { StatsCounter } from '../components/StatsCounter';
-import { ExpertsSection } from '../components/ExpertsSection';
 import { TestimonialSlider } from '../components/TestimonialSlider';
 import { FaqAccordion } from '../components/FaqAccordion';
 import { PreFooterCTA } from '../components/PreFooterCTA';
@@ -26,7 +26,6 @@ import {
   blogArticles,
   faqsData,
   industriesData,
-  whyChooseUsData,
 } from '../data/content';
 
 const trustIndicators = [
@@ -230,46 +229,8 @@ export function HomePage() {
       {/* 3. GLOBAL CLIENTS SECTION */}
       <GlobalClientsSection />
 
-      {/* 4. TRUST SECTION: WHY BUSINESSES CHOOSE CLARIVO CONSULTING */}
-      <section className="bg-white py-24 lg:py-32 border-b border-slate-200">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <div className="mx-auto max-w-2xl text-center mb-16">
-              <div className="mb-3 inline-flex items-center gap-2">
-                <span className="h-[2px] w-6 bg-[#14B8A6]" />
-                <span className="text-[12.5px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
-                  Institutional Trust
-                </span>
-                <span className="h-[2px] w-6 bg-[#14B8A6]" />
-              </div>
-              <h2 className="text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl">
-                Why Businesses Choose Clarivo Consulting
-              </h2>
-              <p className="mt-4 text-[16px] leading-relaxed text-[#475569]">
-                Built for corporations, growth-stage firms, and international founders who demand accuracy, discretion, and dependable cross-border execution.
-              </p>
-            </div>
-          </Reveal>
-
-          <div className="grid grid-cols-1 gap-7 md:grid-cols-2 lg:grid-cols-3">
-            {whyChooseUsData.map((item, idx) => (
-              <Reveal key={item.title} delayMs={(idx % 3) * 70}>
-                <div className="corporate-card h-full p-8">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#0F172A] text-[#14B8A6]">
-                    <DynamicIcon name={item.icon} className="h-5 w-5" />
-                  </div>
-                  <h3 className="mt-5 text-[18.5px] font-bold text-[#111827]">
-                    {item.title}
-                  </h3>
-                  <p className="mt-3 text-[14.5px] leading-relaxed text-[#475569]">
-                    {item.description}
-                  </p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* 4. WHY CHOOSE CLARIVO CONSULTING */}
+      <WhyChooseClarivoSection background="white" />
 
       {/* 5. ABOUT US */}
       <section className="bg-[#F8FAFC] py-24 lg:py-28">
@@ -410,10 +371,7 @@ export function HomePage() {
       {/* 8. MID-PAGE CTA */}
       <PreFooterCTA variant="mid" />
 
-      {/* 9. QUALIFIED ACCOUNTANTS & CONSULTANTS */}
-      <ExpertsSection />
-
-      {/* 10. CLIENT TESTIMONIALS */}
+      {/* 9. CLIENT TESTIMONIALS */}
       <section className="bg-white py-24 lg:py-28 border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
