@@ -17,6 +17,7 @@ import {
   KeyRound,
   Landmark,
   Laptop,
+  Layers,
   Lock,
   Plane,
   Receipt,
@@ -26,6 +27,7 @@ import {
   ShoppingBag,
   ShoppingCart,
   Store,
+  TrendingUp,
   Users,
   Zap,
 } from 'lucide-react';
@@ -60,6 +62,8 @@ const iconMap = {
   Plane,
   Ship,
   ShoppingCart,
+  TrendingUp,
+  Layers,
 };
 
 export type IconName = keyof typeof iconMap;

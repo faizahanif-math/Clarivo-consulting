@@ -2,10 +2,11 @@ export interface ExpertProfile {
   id: string;
   name: string;
   designation: string;
+  practiceDivision: string;
   roleBadge?: string;
   /**
    * Image path inside /public. To replace a placeholder with a real photo later,
-   * simply update this path (e.g., '/images/team/faiza-hanif.jpg') without changing any layout code.
+   * update this path (e.g., '/images/team/faiza-hanif.jpg') without changing any layout code.
    */
   photo: string;
   photoAlt: string;
@@ -16,21 +17,49 @@ export interface ExpertProfile {
   email?: string;
 }
 
+export const practiceDivisions = [
+  {
+    title: 'Qualified Accounting Professionals',
+    description:
+      'IFRS financial reporting, remote general ledger governance, audit readiness, and virtual CFO oversight.',
+    icon: 'Calculator' as const,
+  },
+  {
+    title: 'Tax & Compliance Specialists',
+    description:
+      'Domestic and cross-border tax compliance, statutory registrations, corporate filings, and regulatory advisory.',
+    icon: 'Scale' as const,
+  },
+  {
+    title: 'Technology & Digital Solutions',
+    description:
+      'Cloud accounting deployment, automated client workflows, secure documentation, and digital service delivery.',
+    icon: 'Cpu' as const,
+  },
+  {
+    title: 'Business Analytics Specialists',
+    description:
+      'Management reporting, cash-flow intelligence, KPI dashboards, and structured financial data management.',
+    icon: 'TrendingUp' as const,
+  },
+];
+
 export const expertsData: ExpertProfile[] = [
   {
     id: 'shamas-choudhary',
     name: 'Shamas Choudhary',
-    designation: 'CA Finalist | Audit & Tax Consultant',
+    designation: 'Qualified Accounting Professional | Tax & Compliance Specialist',
+    practiceDivision: 'Tax, Audit & Accounting Practice',
     photo: '/images/team/shamas-choudhary.jpg',
-    photoAlt: 'Shamas Choudhary — CA Finalist, Audit and Tax Consultant at Clarivo Consulting',
+    photoAlt:
+      'Shamas Choudhary — Qualified Accounting Professional and Tax & Compliance Specialist at Clarivo Consulting',
     isPlaceholderPhoto: false,
-    bio: 'Shamas Choudhary is a CA Finalist with completed articleship and professional experience in audit, taxation, financial reporting, and regulatory compliance. He helps businesses maintain compliance with FBR and SECP requirements while providing practical financial guidance and business advisory services.',
+    bio: 'Shamas Choudhary is a Qualified Accounting Professional with extensive experience in audit support, domestic and international taxation, IFRS financial reporting, and regulatory compliance. He advises businesses across multiple jurisdictions on corporate governance, tax compliance, and practical financial strategy.',
     expertiseTags: [
-      'Tax Advisory',
-      'Income Tax',
-      'Sales Tax',
-      'Audit',
+      'Tax Compliance',
       'Financial Reporting',
+      'Audit Support',
+      'Virtual CFO Support',
       'SECP Compliance',
       'Business Advisory',
       'Risk Assessment',
@@ -41,21 +70,22 @@ export const expertsData: ExpertProfile[] = [
   {
     id: 'faiza-hanif',
     name: 'Faiza Hanif',
-    designation: 'Team Leader | Technology & Digital Solutions Specialist',
+    designation: 'Team Leader | Technology & Digital Solutions',
+    practiceDivision: 'Technology & Digital Operations',
     roleBadge: 'Team Leader',
     // Easily replace with Faiza Hanif's real photo later: e.g., '/images/team/faiza-hanif.jpg'
     photo: '/images/team/female-placeholder.jpg',
-    photoAlt: 'Faiza Hanif — Team Leader and Technology & Digital Solutions Specialist at Clarivo Consulting',
+    photoAlt:
+      'Faiza Hanif — Team Leader and Technology & Digital Solutions Specialist at Clarivo Consulting',
     isPlaceholderPhoto: true,
-    bio: 'Faiza Hanif manages the technology and digital operations of Clarivo Consulting. She focuses on website management, client communication, digital solutions, workflow improvement, and technology-driven support that enhances the overall client experience.',
+    bio: 'Faiza Hanif leads technology and digital operations at Clarivo Consulting. She oversees digital infrastructure, automated client onboarding, remote delivery workflows, and technology-driven solutions that ensure seamless international client support.',
     expertiseTags: [
-      'Website Management',
+      'Technology & Digital Solutions',
       'Business Technology',
-      'Digital Solutions',
-      'Client Support',
-      'Automation',
+      'Workflow Automation',
+      'Client Operations',
       'Process Improvement',
-      'Technology Consulting',
+      'Digital Governance',
     ],
     linkedinUrl: 'https://www.linkedin.com/in/faiza-hanif-b84561352',
     email: 'faizahanif192@gmail.com',
@@ -63,19 +93,21 @@ export const expertsData: ExpertProfile[] = [
   {
     id: 'laiba-hanif',
     name: 'Laiba Hanif',
-    designation: 'Data Science & Business Analytics Specialist',
+    designation: 'Business Analytics Specialist | Financial Reporting & Insights',
+    practiceDivision: 'Business Analytics & Reporting',
     // Easily replace with Laiba Hanif's real photo later: e.g., '/images/team/laiba-hanif.jpg'
     photo: '/images/team/female-placeholder.jpg',
-    photoAlt: 'Laiba Hanif — Data Science and Business Analytics Specialist at Clarivo Consulting',
+    photoAlt:
+      'Laiba Hanif — Business Analytics Specialist at Clarivo Consulting',
     isPlaceholderPhoto: true,
-    bio: 'Laiba Hanif specializes in business analytics, financial data management, reporting, and operational support. She transforms business data into meaningful insights that help improve decision-making and organizational performance.',
+    bio: 'Laiba Hanif is a Business Analytics Specialist focused on financial data management, executive reporting, and operational intelligence. She transforms complex accounting and business data into clear insights that strengthen organizational decision-making.',
     expertiseTags: [
-      'Data Analytics',
-      'Business Intelligence',
+      'Business Analytics',
       'Financial Reporting',
-      'Documentation',
+      'Business Intelligence',
       'Data Management',
-      'Business Insights',
+      'Documentation',
+      'Executive Insights',
     ],
     // LinkedIn intentionally omitted until available
   },

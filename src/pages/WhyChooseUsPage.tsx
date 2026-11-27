@@ -11,15 +11,15 @@ export function WhyChooseUsPage() {
   return (
     <>
       <SEOHead
-        title="Why Choose Us"
-        description="Discover why individuals, startups, SMEs, and corporations trust Clarivo Consulting for CA Finalist tax expertise, technology-driven workflows, transparent pricing, and strict confidentiality."
+        title="Why Businesses Choose Clarivo Consulting"
+        description="Discover why organizations locally and internationally choose Clarivo Consulting for our professional team, reliable services, confidential client information, technology-driven solutions, timely compliance, and international support."
         canonicalPath="/why-choose-us"
       />
 
       <PageBanner
-        eyebrow="The Clarivo Advantage"
-        title="Why Choose Clarivo Consulting"
-        subtitle="Institutional financial standards, CA Finalist oversight, and modern digital processes designed to give you complete peace of mind."
+        eyebrow="The Clarivo Standard"
+        title="Why Businesses Choose Clarivo Consulting"
+        subtitle="Institutional financial standards, qualified accounting oversight, and technology-driven delivery supporting clients locally and internationally."
         breadcrumbLabel="Why Choose Us"
       />
 
@@ -47,9 +47,11 @@ export function WhyChooseUsPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="mx-auto max-w-2xl text-center mb-12">
-              <h2 className="text-3xl font-bold text-[#111827]">Why Clients Trust Us</h2>
+              <h2 className="text-3xl font-bold text-[#111827]">
+                Client Governance &amp; Assurance
+              </h2>
               <p className="mt-3 text-[16px] text-[#475569]">
-                Six pillars that anchor every advisory engagement at Clarivo Consulting.
+                Six core commitments anchoring every domestic and international engagement.
               </p>
             </div>
           </Reveal>

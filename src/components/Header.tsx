@@ -8,7 +8,7 @@ const primaryNav = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },
   { label: 'Services', to: '/services' },
-  { label: 'Experts', to: '/experts' },
+  { label: 'Consultants', to: '/consultants' },
   { label: 'FAQ', to: '/faq' },
   { label: 'Contact', to: '/contact' },
 ];
@@ -121,6 +121,9 @@ export function Header() {
               </NavLink>
             ))}
             <div className="my-2 border-t border-slate-100 pt-2 flex flex-wrap gap-x-5 gap-y-1 px-3.5 text-[13px] text-[#64748B]">
+              <Link to="/global-clients" className="py-1 hover:text-[#0F172A]">
+                Global Clients
+              </Link>
               <Link to="/industries" className="py-1 hover:text-[#0F172A]">
                 Industries
               </Link>

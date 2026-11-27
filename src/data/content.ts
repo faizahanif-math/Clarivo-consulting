@@ -1,14 +1,14 @@
 export const aboutContent = {
   heading: 'Who We Are',
   paragraphs: [
-    'Clarivo Consulting is a modern tax and accounting consultancy dedicated to helping individuals and businesses manage taxation, accounting, compliance, and financial reporting with confidence.',
-    'Our mission is to simplify complex financial processes through expert guidance, technology-driven solutions, and professional client support.',
-    'We believe in transparency, accuracy, confidentiality, and long-term relationships.',
+    'Clarivo Consulting is an international tax, accounting, and business consulting practice dedicated to helping individuals and organizations manage taxation, financial reporting, compliance, and advisory with clarity and precision.',
+    'Our mission is to simplify complex cross-border and domestic financial obligations through qualified professional guidance, technology-driven workflows, and dependable client support.',
+    'We operate on the core pillars of transparency, accuracy, strict confidentiality, and long-term institutional partnerships across every jurisdiction we serve.',
   ],
   mission:
-    'Deliver reliable tax and accounting solutions that help businesses grow with confidence.',
+    'Deliver reliable, standards-driven tax, accounting, and advisory solutions that empower businesses to operate and scale with confidence locally and internationally.',
   vision:
-    "Become one of Pakistan's most trusted tax and accounting consulting firms by combining financial expertise with modern technology.",
+    'Serve as a globally respected tax, accounting, and financial consulting partner combining institutional financial rigor with modern technology.',
   values: [
     {
       name: 'Integrity',
@@ -20,7 +20,7 @@ export const aboutContent = {
     },
     {
       name: 'Professionalism',
-      description: 'Institutional standards inspired by global advisory practices across every interaction.',
+      description: 'Institutional standards aligned with leading international consulting firms across every interaction.',
     },
     {
       name: 'Innovation',
@@ -32,7 +32,7 @@ export const aboutContent = {
     },
     {
       name: 'Accuracy',
-      description: 'Multi-level reconciliation and CA-trained review ensuring error-free statutory compliance.',
+      description: 'Multi-level reconciliation and qualified professional review ensuring error-free reporting.',
     },
     {
       name: 'Confidentiality',
@@ -42,148 +42,220 @@ export const aboutContent = {
 };
 
 export const statsData = [
-  { value: 100, suffix: '+', label: 'Happy Clients' },
-  { value: 98, suffix: '%', label: 'Client Satisfaction' },
-  { value: 4, suffix: '+', label: 'Years Experience' },
-  { value: 100, suffix: '%', label: 'Confidential Services' },
+  { value: 100, suffix: '+', label: 'Corporate & Individual Clients' },
+  { value: 98, suffix: '%', label: 'Client Retention & Satisfaction' },
+  { value: 8, suffix: '', label: 'Countries Served Globally' },
+  { value: 100, suffix: '%', label: 'Confidential Data Governance' },
 ];
 
 export const whyChooseUsData = [
   {
-    title: 'CA Finalist Expertise',
+    title: 'Professional Team',
     description:
-      'Advisory and compliance overseen by CA Finalist leadership with completed articleship in audit, taxation, and financial reporting.',
+      'Qualified accounting professionals, tax & compliance specialists, technology leads, and business analytics experts collaborating on your engagement.',
     icon: 'Award' as const,
   },
   {
-    title: 'Technology Driven',
+    title: 'Reliable Services',
     description:
-      'Streamlined cloud accounting, digital document workflows, and analytics-backed financial reporting for modern businesses.',
-    icon: 'Cpu' as const,
-  },
-  {
-    title: 'Affordable Pricing',
-    description:
-      'Structured, transparent fee packages tailored for freelancers, startups, SMEs, and established corporations without hidden charges.',
+      'Disciplined month-end closes, structured audit working papers, and consistent regulatory accuracy you can depend on year-round.',
     icon: 'BadgeCheck' as const,
   },
   {
-    title: 'Confidential Service',
+    title: 'Confidential Client Information',
     description:
-      'Strict non-disclosure protocols and controlled access safeguarding your sensitive tax, banking, and corporate records.',
+      'Strict non-disclosure protocols and controlled cloud access safeguarding sensitive tax, payroll, banking, and corporate records.',
     icon: 'Lock' as const,
   },
   {
-    title: 'Fast Response',
+    title: 'Technology Driven Solutions',
     description:
-      'Dedicated digital communication channels ensuring timely updates on FBR deadlines, SECP filings, and regulatory queries.',
+      'Modern cloud accounting platforms, digital document pipelines, and executive analytics dashboards built for remote efficiency.',
+    icon: 'Cpu' as const,
+  },
+  {
+    title: 'Timely Compliance',
+    description:
+      'Proactive statutory calendars and deadline tracking so tax returns, VAT schedules, and corporate filings are submitted well on time.',
     icon: 'Zap' as const,
   },
   {
-    title: 'Professional Support',
+    title: 'International Support',
     description:
-      'Responsive online and physical consultations providing clear, actionable guidance at every stage of your business lifecycle.',
-    icon: 'Headset' as const,
+      'Seamless cross-border consulting and remote accounting teams serving clients across Pakistan, the GCC, the UK, and the USA.',
+    icon: 'Globe' as const,
   },
 ];
 
 export const trustReasonsData = [
   {
-    title: 'Qualified Professionals',
-    description: 'Guided by CA Finalist audit & tax training paired with specialized technology and analytics expertise.',
+    title: 'Qualified Accounting & Tax Teams',
+    description: 'Multidisciplinary specialists across accounting, cross-border tax compliance, digital systems, and business analytics.',
   },
   {
-    title: 'Technology Driven Services',
-    description: 'Digital onboarding, structured cloud bookkeeping, and rapid e-portal submissions.',
+    title: 'Technology Driven Delivery',
+    description: 'Cloud-based ledger management, automated reconciliations, and streamlined digital portals.',
   },
   {
-    title: 'Transparent Pricing',
-    description: 'Clear engagement scope and predictable fees agreed upfront prior to commencement.',
+    title: 'Transparent Engagement Scope',
+    description: 'Clear deliverables and predictable corporate retainers agreed upfront prior to commencement.',
   },
   {
-    title: 'Confidential Client Information',
-    description: 'Enterprise-grade discretion across personal wealth statements, payroll, and corporate financials.',
+    title: 'Strict Confidentiality Standards',
+    description: 'Enterprise-grade discretion across personal wealth statements, payroll registers, and board financials.',
   },
   {
-    title: 'Fast Turnaround Time',
-    description: 'Proactive deadline tracking so returns, registrations, and statutory forms are filed well on time.',
+    title: 'Timely Global Turnaround',
+    description: 'Dedicated multi-time-zone coordination ensuring zero missed statutory or management reporting deadlines.',
   },
   {
-    title: 'Personalized Business Support',
-    description: 'Tailored advisory aligned with your industry, entity type, and growth objectives.',
+    title: 'Personalized Executive Support',
+    description: 'Tailored advisory aligned with your corporate structure, jurisdiction, and expansion roadmap.',
+  },
+];
+
+export type CountryCode = 'PK' | 'AE' | 'SA' | 'QA' | 'OM' | 'BH' | 'GB' | 'US';
+
+export interface GlobalCountryItem {
+  code: CountryCode;
+  name: string;
+  region: string;
+  focus: string;
+  servicesHighlight: string[];
+}
+
+export const globalClientsIntro =
+  'We provide remote tax, accounting, bookkeeping, financial reporting, compliance support and business advisory services for individuals and businesses across multiple countries.';
+
+export const globalCountriesData: GlobalCountryItem[] = [
+  {
+    code: 'PK',
+    name: 'Pakistan',
+    region: 'South Asia Hub',
+    focus: 'Full-scope FBR income & sales tax, SECP company incorporation, IFRS accounting, and audit readiness.',
+    servicesHighlight: ['FBR & SECP Compliance', 'Audit Support', 'Corporate Advisory'],
+  },
+  {
+    code: 'AE',
+    name: 'United Arab Emirates (UAE)',
+    region: 'GCC',
+    focus: 'Remote IFRS bookkeeping, UAE Corporate Tax & VAT compliance support, and management reporting for Dubai & Abu Dhabi entities.',
+    servicesHighlight: ['UAE VAT & Tax Support', 'IFRS Reporting', 'Virtual CFO'],
+  },
+  {
+    code: 'SA',
+    name: 'Saudi Arabia',
+    region: 'GCC',
+    focus: 'Structured financial accounting, ZATCA-aligned bookkeeping schedules, payroll processing, and business advisory.',
+    servicesHighlight: ['Remote Accounting', 'Bookkeeping', 'Financial Reporting'],
+  },
+  {
+    code: 'QA',
+    name: 'Qatar',
+    region: 'GCC',
+    focus: 'Outsourced accounting desks, financial statement compilation, and executive cash-flow reporting for Qatari SMEs.',
+    servicesHighlight: ['Accounting Outsourcing', 'Financial Statements', 'Business Advisory'],
+  },
+  {
+    code: 'OM',
+    name: 'Oman',
+    region: 'GCC',
+    focus: 'Cloud bookkeeping, VAT reconciliation schedules, payroll management, and compliance consulting.',
+    servicesHighlight: ['International Bookkeeping', 'VAT Support', 'Payroll Processing'],
+  },
+  {
+    code: 'BH',
+    name: 'Bahrain',
+    region: 'GCC',
+    focus: 'Remote ledger maintenance, financial reporting packs, and virtual finance department support.',
+    servicesHighlight: ['Remote Accounting', 'Compliance Consulting', 'Virtual CFO'],
+  },
+  {
+    code: 'GB',
+    name: 'United Kingdom (UK)',
+    region: 'Europe',
+    focus: 'Cloud bookkeeping (Xero / QuickBooks), UK management accounts, payroll schedules, and accounting outsourcing.',
+    servicesHighlight: ['International Bookkeeping', 'Management Reporting', 'Outsourcing'],
+  },
+  {
+    code: 'US',
+    name: 'United States (USA)',
+    region: 'North America',
+    focus: 'Remote US bookkeeping, accrual financial reporting, Virtual CFO forecasting, and multi-state back-office accounting.',
+    servicesHighlight: ['Remote Accounting', 'Virtual CFO Support', 'Financial Reporting'],
   },
 ];
 
 export const industriesData = [
   {
-    name: 'Freelancers',
-    focus: 'NTN registration, IT remittance tax exemptions, and annual IRIS wealth statements.',
-    icon: 'Laptop' as const,
-  },
-  {
-    name: 'IT Exporters',
-    focus: 'PSEB registration, export proceeds compliance, and corporate tax structuring.',
-    icon: 'Globe' as const,
-  },
-  {
-    name: 'SMEs',
-    focus: 'Full-cycle monthly bookkeeping, payroll management, and FBR withholding filings.',
-    icon: 'Store' as const,
-  },
-  {
-    name: 'Private Companies',
-    focus: 'SECP annual statutory returns, IFRS financial statements, and audit support.',
+    name: 'Corporate Enterprises',
+    focus: 'Consolidated IFRS financial reporting, Virtual CFO oversight, and regulatory compliance consulting.',
     icon: 'Building2' as const,
   },
   {
+    name: 'IT Exporters & SaaS',
+    focus: 'Cross-border revenue accounting, PSEB/export compliance, and multi-currency ledger reconciliation.',
+    icon: 'Globe' as const,
+  },
+  {
+    name: 'E-Commerce & Retail',
+    focus: 'Payment gateway settlement tracking, inventory accounting, and indirect tax reconciliation.',
+    icon: 'ShoppingCart' as const,
+  },
+  {
+    name: 'SMEs & Agencies',
+    focus: 'Dedicated remote bookkeeping, monthly financial close, payroll processing, and cash-flow planning.',
+    icon: 'Store' as const,
+  },
+  {
     name: 'Manufacturing',
-    focus: 'Cost accounting, inventory valuation, and federal sales tax input reconciliation.',
+    focus: 'Cost accounting, inventory valuation, and federal/regional sales tax input reconciliation.',
     icon: 'Factory' as const,
   },
   {
-    name: 'Retail',
-    focus: 'POS compliance, multi-branch ledger consolidation, and sales tax reporting.',
-    icon: 'ShoppingBag' as const,
-  },
-  {
-    name: 'Healthcare',
-    focus: 'Clinic & hospital accounting, practitioner tax returns, and regulatory reporting.',
-    icon: 'HeartPulse' as const,
-  },
-  {
-    name: 'Education',
-    focus: 'Institutional budgeting, payroll compliance, and exempt/non-profit governance.',
-    icon: 'GraduationCap' as const,
-  },
-  {
-    name: 'Construction',
-    focus: 'Project-wise cost tracking, contractor withholding tax, and provincial tax filings.',
-    icon: 'HardHat' as const,
-  },
-  {
-    name: 'Real Estate',
-    focus: 'Capital gains structuring, Section 7E compliance, and developer accounting.',
+    name: 'Real Estate & Construction',
+    focus: 'Project-wise cost tracking, capital gains structuring, and developer financial governance.',
     icon: 'Landmark' as const,
   },
   {
-    name: 'Landlords',
-    focus: 'Rental income tax computation, property wealth reconciliation, and ATL status.',
-    icon: 'KeyRound' as const,
+    name: 'Healthcare & Education',
+    focus: 'Institutional budgeting, payroll compliance, and structured management reporting.',
+    icon: 'HeartPulse' as const,
   },
   {
-    name: 'Overseas Pakistanis',
-    focus: 'Non-resident filer status, remittance documentation, and asset advisory.',
-    icon: 'Plane' as const,
-  },
-  {
-    name: 'Import Export',
-    focus: 'PSW/WeBOC tax alignment, customs withholding credits, and trade compliance.',
+    name: 'Import & Export',
+    focus: 'Trade documentation alignment, customs withholding credits, and multi-currency payables.',
     icon: 'Ship' as const,
   },
   {
-    name: 'E-commerce Businesses',
-    focus: 'Payment gateway reconciliation, COD ledger tracking, and sales tax filings.',
-    icon: 'ShoppingCart' as const,
+    name: 'Overseas Residents & Expats',
+    focus: 'Cross-border asset reporting, non-resident compliance, and remote business registration support.',
+    icon: 'Plane' as const,
+  },
+  {
+    name: 'Independent Consultants',
+    focus: 'Streamlined income tax compliance, bank remittance documentation, and wealth reconciliation.',
+    icon: 'Laptop' as const,
+  },
+  {
+    name: 'Property & Landlords',
+    focus: 'Rental income tax computation, property wealth statements, and compliance filings.',
+    icon: 'KeyRound' as const,
+  },
+  {
+    name: 'Professional Services',
+    focus: 'Partner distribution accounting, time-to-bill analytics, and statutory compliance.',
+    icon: 'Briefcase' as const,
+  },
+  {
+    name: 'Logistics & Supply Chain',
+    focus: 'Fleet cost reporting, vendor withholding tax governance, and working capital advisory.',
+    icon: 'HardHat' as const,
+  },
+  {
+    name: 'Hospitality & Retail Chains',
+    focus: 'Multi-branch ledger consolidation, POS compliance, and automated payroll workflows.',
+    icon: 'ShoppingBag' as const,
   },
 ];
 
@@ -200,28 +272,28 @@ export const testimonialsData: TestimonialItem[] = [
   {
     id: 't1',
     quote:
-      'Clarivo Consulting made our tax filing process simple and stress-free. Highly recommended.',
+      'Clarivo Consulting brought institutional structure to our financial reporting and cross-border tax compliance. Their responsiveness and accuracy are exceptional.',
     author: 'Tariq Mahmood',
     role: 'Managing Director',
-    sector: 'Private Limited Enterprise',
+    sector: 'Trading & Distribution Group (Pakistan & UAE)',
     rating: 5,
   },
   {
     id: 't2',
     quote:
-      'Professional team, quick response, and excellent accounting services.',
+      'Their remote accounting and Virtual CFO support gave our leadership team complete visibility over cash flow and monthly margins without local overhead.',
     author: 'Ayesha Siddiqui',
-    role: 'Founder & Lead Consultant',
-    sector: 'IT & Digital Exports',
+    role: 'Chief Operating Officer',
+    sector: 'Technology & Digital Exports (UK & Pakistan)',
     rating: 5,
   },
   {
     id: 't3',
     quote:
-      'Reliable financial consultants with outstanding client support.',
+      'Reliable financial consultants with disciplined compliance calendars, confidential handling of payroll, and clear executive reporting.',
     author: 'Kamran Qureshi',
     role: 'Operations Director',
-    sector: 'Manufacturing & Trade SME',
+    sector: 'Manufacturing & Industrial Services',
     rating: 5,
   },
 ];
@@ -234,40 +306,40 @@ export interface FaqItem {
 
 export const faqsData: FaqItem[] = [
   {
-    id: 'ntn-docs',
-    question: 'What documents are required for NTN Registration?',
+    id: 'international-remote',
+    question: 'How does Clarivo Consulting deliver remote accounting & tax support internationally?',
     answer:
-      'For individual NTN registration (salaried, freelancer, or sole proprietor), you typically need a clear copy of your valid CNIC, active mobile number registered in your own name, personal email address, recent electricity/gas bill or tenancy agreement for business premises (if applicable), and letterhead/bank maintenance certificate for business NTN. For companies or AOPs, SECP incorporation documents or partnership deeds are also required.',
+      'We operate securely via cloud accounting platforms (QuickBooks Online, Xero, Zoho Books) and encrypted document portals, assigning a dedicated accounting and compliance team aligned with your local time zone across the UAE, Saudi Arabia, Qatar, Oman, Bahrain, the UK, the USA, and Pakistan.',
+  },
+  {
+    id: 'ntn-docs',
+    question: 'What documents are required for NTN & Business Registration?',
+    answer:
+      'For individual or sole-proprietor NTN registration in Pakistan, you generally need a valid CNIC, registered mobile number, active email address, and utility bill/tenancy agreement for business premises. For corporate entity incorporation (Pvt. Ltd., SMC, LLP), director identification, proposed business objects, and shareholding details are required.',
   },
   {
     id: 'company-reg-time',
-    question: 'How long does company registration take?',
+    question: 'How long does corporate registration take?',
     answer:
-      'Under normal SECP processing, Private Limited or Single Member Company (SMC) incorporation typically takes 5 to 10 business days from name reservation approval, provided all director CNICs, digital signatures/e-Services verifications, and Memorandum & Articles details are complete. Subsequent NTN and bank account documentation are coordinated immediately upon incorporation.',
+      'Under normal regulatory processing with SECP, Private Limited or Single Member Company incorporation typically completes within 5 to 10 business days following name reservation approval, provided all shareholder verifications and constitutional documents are complete.',
   },
   {
-    id: 'freelancer-tax',
-    question: 'Can freelancers file tax returns?',
+    id: 'virtual-cfo-outsourcing',
+    question: 'Who should consider Virtual CFO Support or Accounting Outsourcing?',
     answer:
-      'Yes. Freelancers and remote IT/software service providers in Pakistan should register their NTN and file annual income tax returns on FBR IRIS to appear on the Active Taxpayer List (ATL). Doing so reduces withholding taxes on banking transactions, property, and vehicles, and allows eligible IT exporters (especially PSEB-registered freelancers) to benefit from reduced final tax rates.',
-  },
-  {
-    id: 'online-consultation',
-    question: 'Do you provide online consultation?',
-    answer:
-      'Yes. Clarivo Consulting offers seamless online consultations via Zoom, Google Meet, Microsoft Teams, and WhatsApp across Pakistan and internationally, alongside scheduled physical consultations for clients who prefer in-person advisory.',
+      'Growing SMEs, multi-region e-commerce brands, IT exporters, and international subsidiaries that require senior financial forecasting, IFRS reporting, and disciplined month-end closes—without the cost of a full-time in-house CFO or finance department—benefit significantly from our remote advisory retainers.',
   },
   {
     id: 'overseas-pakistanis',
-    question: 'Can overseas Pakistanis use your services?',
+    question: 'Can Overseas Pakistanis and foreign-owned businesses use your services?',
     answer:
-      'Absolutely. We assist Overseas Pakistanis with non-resident FBR filer status, Active Taxpayer List (ATL) maintenance, property & rental income compliance, Section 7E exemptions where applicable, remittance documentation, and remote business or company registration in Pakistan.',
+      'Yes. We regularly support Overseas Pakistanis and international founders with non-resident tax compliance, property & remittance documentation, remote company formation, and ongoing cross-border bookkeeping.',
   },
   {
     id: 'contact-team',
-    question: 'How can I contact your team?',
+    question: 'How can I schedule a consultation with Clarivo Consulting?',
     answer:
-      'You can reach our advisory team directly by calling or messaging 0339-4900149 or 0329-8898834 on WhatsApp, submitting an inquiry through our Contact page, or scheduling a dedicated session via the Book Free Consultation form.',
+      'You can schedule a confidential consultation directly via our Book Consultation page, reach our advisory desk on WhatsApp or phone at 0339-4900149 or 0329-8898834, or submit an inquiry through our Contact page.',
   },
 ];
 
@@ -296,90 +368,89 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    id: 'cross-border-bookkeeping-standards',
+    title: 'Building Audit-Ready IFRS & Multi-Currency Books for GCC & UK Businesses',
+    category: 'Accounting Tips',
+    readTime: '5 min read',
+    date: 'November 2026',
+    excerpt:
+      'How standardized monthly closes, multi-currency reconciliations, and structured chart of accounts keep growing international firms audit-ready.',
+    content: [
+      'Operating across multiple currencies and jurisdictions introduces FX translation nuances, payment gateway timing differences, and cross-border tax documentation requirements.',
+      'By establishing a disciplined month-end close checklist—covering bank & gateway reconciliations, accruals, intercompany balances, and supporting schedules—leadership teams maintain accurate IFRS-aligned reporting year-round.',
+      'Clarivo Consulting supports remote finance operations across the UAE, Saudi Arabia, Qatar, Oman, Bahrain, the UK, the US, and Pakistan.',
+    ],
+    author: 'Clarivo Accounting Practice',
+  },
+  {
     id: 'atl-compliance-guide',
-    title: 'Active Taxpayer List (ATL) 2026: Key Deadlines & Benefits for Individuals and SMEs',
+    title: 'Active Taxpayer List (ATL) & Statutory Compliance: Protecting Working Capital',
     category: 'Tax Updates',
     readTime: '4 min read',
     date: 'November 2026',
     excerpt:
-      'Understanding how timely income tax filing protects your business from elevated withholding tax rates on banking, property, and commercial transactions.',
+      'Understanding how timely income tax filing protects enterprises and individuals from elevated withholding tax deductions.',
     content: [
-      'Maintaining Active Taxpayer List (ATL) status on the Federal Board of Revenue (FBR) registry is one of the highest-return compliance steps for individuals, freelancers, and corporate entities in Pakistan.',
-      'Non-filers face substantially higher withholding deductions across bank cash withdrawals, vehicle registrations, property transfers, dividend distributions, and vendor payments—directly eroding working capital.',
-      'Clarivo Consulting recommends reconciling bank statements, tax deduction certificates (CPRs), and wealth statements at least 45 days prior to statutory deadlines to ensure accurate and penalty-free submission.',
+      'Maintaining Active Taxpayer status is one of the highest-return compliance controls for individuals, consultants, and corporate entities operating in Pakistan.',
+      'Non-compliant profiles incur substantially higher withholding deductions across banking transactions, property transfers, dividend distributions, and commercial vendor settlements.',
+      'Reconciling bank statements, withholding certificates, and wealth schedules well ahead of statutory deadlines ensures accurate and penalty-free filing.',
     ],
-    author: 'Shamas Choudhary',
+    author: 'Clarivo Tax & Compliance Practice',
   },
   {
     id: 'fbr-iris-it-exports',
-    title: 'FBR Documentation Checklist for IT Exporters & Freelance Service Providers',
+    title: 'Compliance Documentation for Cross-Border IT & Service Exporters',
     category: 'FBR News',
     readTime: '5 min read',
     date: 'November 2026',
     excerpt:
-      'Essential Proceeds Realization Certificates (PRCs), PSEB registration steps, and IRIS reporting rules for foreign remittance earners.',
+      'Essential Proceeds Realization Certificates (PRCs), export agreements, and statutory reporting controls for international service providers.',
     content: [
-      'Pakistan’s IT and IT-enabled services (ITeS) exporters enjoy preferential tax treatment provided export proceeds are brought into Pakistan through formal banking channels and properly documented.',
-      'Key records include bank-issued Proceeds Realization Certificates (PRCs), export service invoices/contracts, and valid Pakistan Software Export Board (PSEB) registration where reduced tax rates apply.',
-      'Proper classification under FBR IRIS prevents inadvertent classification of foreign remittances as unverified local income during automated compliance reviews.',
+      'Technology and professional service exporters operating internationally must maintain structured documentation linking foreign remittance inflows to verified export contracts and invoices.',
+      'Key compliance artifacts include bank-issued Proceeds Realization Certificates (PRCs), client service agreements, and valid export board registrations where preferential tax regimes apply.',
     ],
-    author: 'Shamas Choudhary',
+    author: 'Clarivo Tax & Compliance Practice',
   },
   {
-    id: 'cloud-bookkeeping-controls',
-    title: '5 Monthly Bookkeeping Controls Every Growing SME Should Standardize',
-    category: 'Accounting Tips',
-    readTime: '4 min read',
-    date: 'October 2026',
-    excerpt:
-      'Move from year-end spreadsheet scrambles to disciplined monthly close routines that keep management decisions sharp and audit-ready.',
-    content: [
-      'Waiting until the tax filing season to organize invoices and bank statements frequently leads to missed input tax credits and inaccurate profit visibility.',
-      'Implementing a 5-point monthly close—bank reconciliation, accounts receivable aging, vendor withholding verification, payroll ledger sign-off, and digital voucher archiving—creates complete financial clarity year-round.',
-    ],
-    author: 'Laiba Hanif',
-  },
-  {
-    id: 'secp-smc-vs-pvt',
-    title: 'SMC vs. Private Limited Company in Pakistan: Choosing the Right SECP Structure',
-    category: 'Company Registration',
-    readTime: '6 min read',
-    date: 'October 2026',
-    excerpt:
-      'Comparing liability protection, shareholder governance, banking readiness, and annual SECP compliance obligations before incorporation.',
-    content: [
-      'Solo founders often weigh registering as a Single Member Company (SMC-Pvt. Ltd.) against a standard multi-director Private Limited Company.',
-      'While an SMC offers limited liability for a single owner with a nominee director requirement, a standard Pvt. Ltd. structure provides cleaner flexibility when onboarding co-founders, institutional partners, or equity investors.',
-      'Evaluating future capital plans and regulatory licensing early avoids costly restructuring post-incorporation.',
-    ],
-    author: 'Shamas Choudhary',
-  },
-  {
-    id: 'analytics-financial-growth',
-    title: 'Turning Financial Data into Executive Decisions: A Practical Guide for Founders',
+    id: 'virtual-cfo-cashflow',
+    title: 'When Scaling Businesses Need Virtual CFO & Executive Financial Reporting',
     category: 'Business Growth',
     readTime: '5 min read',
     date: 'October 2026',
     excerpt:
-      'How structured cash-flow metrics, margin analytics, and automated reporting empower SME leadership to scale sustainably.',
+      'Moving beyond historical bookkeeping to 13-week cash-flow forecasting, unit margin intelligence, and board-ready financial governance.',
     content: [
-      'Revenue growth without margin and cash-conversion visibility can strain business liquidity.',
-      'By pairing clean accounting ledgers with automated KPI dashboards—tracking gross margin by service line, debtor days, and operating expense ratios—founders gain real-time foresight before cash bottlenecks occur.',
+      'Revenue expansion without working-capital visibility frequently creates liquidity pressure even for profitable firms.',
+      'Virtual CFO oversight bridges the gap between day-to-day bookkeeping and executive strategy—delivering rolling cash-flow projections, budget variance reviews, and KPI dashboards that guide capital allocation.',
     ],
     author: 'Faiza Hanif & Laiba Hanif',
   },
   {
-    id: 'secp-annual-compliance',
-    title: 'Post-Incorporation Compliance Calendar: Form A, Form 29 & Statutory Registers',
+    id: 'secp-smc-vs-pvt',
+    title: 'Selecting the Right Corporate Entity Structure Before Registration',
+    category: 'Company Registration',
+    readTime: '6 min read',
+    date: 'October 2026',
+    excerpt:
+      'Evaluating liability protection, shareholder governance, banking readiness, and ongoing statutory compliance before incorporating.',
+    content: [
+      'Choosing between a Single Member Company, Private Limited Company, or cross-border subsidiary shapes your future equity flexibility, tax posture, and banking onboarding.',
+      'Evaluating governance requirements, director mandates, and annual statutory obligations early prevents costly restructuring after launch.',
+    ],
+    author: 'Clarivo Corporate Advisory',
+  },
+  {
+    id: 'corporate-compliance-calendar',
+    title: 'Annual Statutory Governance: Maintaining Penalty-Free Corporate Standing',
     category: 'Compliance',
     readTime: '4 min read',
     date: 'September 2026',
     excerpt:
-      'A practical reference for newly incorporated companies to stay penalty-free with SECP annual returns and statutory filings.',
+      'A practical framework for tracking annual corporate returns, statutory registers, and external audit timelines.',
     content: [
-      'Incorporating a company with the SECP is only the beginning of corporate governance. Companies must appoint auditors where applicable, hold Annual General Meetings (AGMs), and file Form A and financial statements within statutory timelines.',
-      'Maintaining an updated statutory compliance calendar protects directors from regulatory penalties and preserves good standing with banks and corporate counterparties.',
+      'Corporate registration is only the first step of institutional governance. Companies must maintain statutory registers, board minutes, annual returns, and audited financial statements within regulatory windows.',
+      'A centralized compliance calendar safeguards directors against administrative penalties and preserves strong standing with banks and international counterparties.',
     ],
-    author: 'Shamas Choudhary',
+    author: 'Clarivo Compliance Consulting',
   },
 ];

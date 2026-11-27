@@ -1,15 +1,17 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
   Check,
-  CheckCircle2,
+  Compass,
   MessageCircle,
+  Phone,
   Shield,
   Target,
-  Compass,
 } from 'lucide-react';
 import { SEOHead } from '../components/SEOHead';
 import { HeroIllustration } from '../components/HeroIllustration';
+import { GlobalClientsSection } from '../components/GlobalClientsSection';
 import { DynamicIcon } from '../components/ServiceIcon';
 import { StatsCounter } from '../components/StatsCounter';
 import { ExpertsSection } from '../components/ExpertsSection';
@@ -18,70 +20,76 @@ import { FaqAccordion } from '../components/FaqAccordion';
 import { PreFooterCTA } from '../components/PreFooterCTA';
 import { Reveal } from '../components/Reveal';
 import { siteConfig } from '../data/siteConfig';
-import { servicesData } from '../data/services';
+import { internationalServices, statutoryServices } from '../data/services';
 import {
   aboutContent,
   blogArticles,
   faqsData,
   industriesData,
-  trustReasonsData,
   whyChooseUsData,
 } from '../data/content';
 
-const trustBadges = [
-  'Trusted Professionals',
-  'Transparent Fees',
-  'Confidential Service',
-  'Online & Physical Consultation',
+const trustIndicators = [
+  'Qualified Accounting Professionals',
+  'International & Local Advisory',
+  'Confidential Client Governance',
+  'Technology-Driven Reporting',
 ];
 
 export function HomePage() {
+  const [serviceTab, setServiceTab] = useState<'international' | 'statutory'>('international');
+  const activeServices =
+    serviceTab === 'international' ? internationalServices : statutoryServices;
+
   return (
     <>
       <SEOHead
-        title="Clarivo Consulting | Your Trusted Tax & Accounting Experts"
-        description="Helping individuals, freelancers, startups, SMEs and companies stay compliant with FBR, SECP and financial regulations through professional tax, accounting and business advisory services."
+        title="Clarivo Consulting | Trusted Tax & Accounting Partner"
+        description="Clarivo Consulting — Serving Businesses Locally & Internationally with remote tax compliance, international bookkeeping, Virtual CFO support, IFRS financial reporting, and business advisory."
         canonicalPath="/"
       />
 
       {/* 1. HERO SECTION */}
       <section className="relative flex min-h-[calc(100vh-5rem)] items-center overflow-hidden border-b border-slate-200 bg-[#F8FAFC]">
-        {/* Background Office Image + Very Soft Overlay */}
         <div className="absolute inset-0 z-0">
           <img
             src="/images/hero-office.jpg"
-            alt="Clarivo Consulting modern corporate office"
-            className="h-full w-full object-cover object-center opacity-30"
+            alt="Clarivo Consulting international corporate advisory workspace"
+            className="h-full w-full object-cover object-center opacity-25"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#F8FAFC]/95 via-[#F8FAFC]/88 to-[#F8FAFC]/75" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#F8FAFC]/96 via-[#F8FAFC]/90 to-[#F8FAFC]/78" />
         </div>
 
-        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-12">
-            {/* Left Column: Headline, Subheading, Buttons, Trust Badges */}
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+          <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-12">
+            {/* Left Column */}
             <div className="lg:col-span-7 animate-fade-up">
-              <div className="mb-5 inline-flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 shadow-sm">
+              <div className="mb-5 inline-flex items-center gap-2.5 rounded-full border border-slate-200 bg-white px-4 py-1.5 shadow-xs">
                 <span className="h-2 w-2 rounded-full bg-[#14B8A6]" />
                 <span className="text-[12.5px] font-semibold tracking-wide text-[#0F172A]">
-                  FBR, SECP &amp; Corporate Financial Advisory
+                  International Tax, Audit &amp; Business Consulting
                 </span>
               </div>
 
-              <h1 className="text-4xl font-bold tracking-tight text-[#111827] sm:text-5xl lg:text-[52px] lg:leading-[1.12]">
-                Your Trusted Tax &amp; Accounting Experts
+              <h1 className="text-4xl font-bold tracking-tight text-[#111827] sm:text-5xl lg:text-[54px] lg:leading-[1.1]">
+                Trusted Tax &amp; Accounting Partner
               </h1>
 
-              <p className="mt-6 max-w-2xl text-[17px] leading-relaxed text-[#475569] sm:text-[18px]">
-                Helping individuals, freelancers, startups, SMEs and companies stay compliant with FBR, SECP and financial regulations through professional tax, accounting and business advisory services.
+              <p className="mt-4 font-['Manrope'] text-xl font-semibold text-[#0F766E] sm:text-2xl">
+                Serving Businesses Locally &amp; Internationally
               </p>
 
-              {/* CTA Buttons */}
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <p className="mt-5 max-w-2xl text-[16.5px] leading-relaxed text-[#475569] sm:text-[17.5px]">
+                Delivering institutional-grade tax compliance, international bookkeeping, IFRS financial reporting, Virtual CFO support, and strategic business advisory across Pakistan, the GCC, the United Kingdom, and the United States.
+              </p>
+
+              {/* 3 Professional CTA Buttons */}
+              <div className="mt-9 flex flex-wrap items-center gap-3.5">
                 <Link
                   to="/consultation"
                   className="btn-corporate-primary inline-flex items-center gap-2 rounded-lg px-7 py-3.5 text-[15px] font-semibold"
                 >
-                  <span>Book Free Consultation</span>
+                  <span>Book Consultation</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <a
@@ -91,27 +99,34 @@ export function HomePage() {
                   className="btn-corporate-secondary inline-flex items-center gap-2 rounded-lg px-6 py-3.5 text-[15px] font-semibold"
                 >
                   <MessageCircle className="h-4.5 w-4.5 text-[#059669]" />
-                  <span>WhatsApp Now</span>
+                  <span>WhatsApp Us</span>
+                </a>
+                <a
+                  href={siteConfig.phones[0].href}
+                  className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white/80 px-5 py-3.5 text-[15px] font-semibold text-[#0F172A] transition-all duration-300 hover:border-[#0F172A] hover:bg-[#0F172A] hover:text-white"
+                >
+                  <Phone className="h-4 w-4" />
+                  <span>Call Now</span>
                 </a>
               </div>
 
-              {/* Small Trust Badges */}
-              <div className="mt-9 grid grid-cols-1 gap-x-6 gap-y-2.5 border-t border-slate-200/80 pt-7 sm:grid-cols-2 max-w-xl">
-                {trustBadges.map((badge) => (
+              {/* Clean Trust Indicators */}
+              <div className="mt-10 grid grid-cols-1 gap-x-8 gap-y-3 border-t border-slate-200/80 pt-7 sm:grid-cols-2 max-w-xl">
+                {trustIndicators.map((item) => (
                   <div
-                    key={badge}
-                    className="flex items-center gap-2 text-[14px] font-medium text-[#0F172A]"
+                    key={item}
+                    className="flex items-center gap-2.5 text-[14px] font-medium text-[#0F172A]"
                   >
                     <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-[#059669]">
                       <Check className="h-3.5 w-3.5" strokeWidth={2.5} />
                     </span>
-                    <span>{badge}</span>
+                    <span>{item}</span>
                   </div>
                 ))}
               </div>
             </div>
 
-            {/* Right Column: Clean Financial Illustration */}
+            {/* Right Column */}
             <div className="lg:col-span-5">
               <HeroIllustration />
             </div>
@@ -119,46 +134,71 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 2. SERVICES PREVIEW */}
-      <section className="bg-white py-20 lg:py-28 border-b border-slate-200">
+      {/* 2. INTERNATIONAL & STATUTORY SERVICES */}
+      <section className="bg-white py-24 lg:py-32 border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end mb-14">
+            <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end mb-12">
               <div className="max-w-2xl">
                 <div className="mb-3 inline-flex items-center gap-2">
                   <span className="h-[2px] w-6 bg-[#14B8A6]" />
                   <span className="text-[12.5px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
-                    Practice Areas
+                    Global &amp; Domestic Practice Areas
                   </span>
                 </div>
                 <h2 className="text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl">
-                  Comprehensive Tax, Accounting &amp; Advisory Services
+                  Comprehensive Accounting, Tax &amp; Advisory Services
                 </h2>
                 <p className="mt-4 text-[16px] leading-relaxed text-[#475569]">
-                  Structured compliance, statutory reporting, and financial consulting tailored for individuals, growing startups, and corporate entities across Pakistan.
+                  Structured financial reporting, remote bookkeeping, Virtual CFO leadership, and regulatory compliance for growing domestic and cross-border organizations.
                 </p>
               </div>
-              <Link
-                to="/services"
-                className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-[#0F172A] hover:text-[#059669] transition-colors shrink-0"
-              >
-                <span>Explore Full Service Scope</span>
-                <ArrowRight className="h-4 w-4" />
-              </Link>
+
+              {/* Practice Toggle */}
+              <div className="inline-flex rounded-xl border border-slate-200 bg-[#F8FAFC] p-1 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => setServiceTab('international')}
+                  className={`rounded-lg px-4 py-2.5 text-[13.5px] font-semibold transition-all duration-300 ${
+                    serviceTab === 'international'
+                      ? 'bg-[#0F172A] text-white shadow-xs'
+                      : 'text-[#475569] hover:text-[#0F172A]'
+                  }`}
+                >
+                  International Services (10)
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setServiceTab('statutory')}
+                  className={`rounded-lg px-4 py-2.5 text-[13.5px] font-semibold transition-all duration-300 ${
+                    serviceTab === 'statutory'
+                      ? 'bg-[#0F172A] text-white shadow-xs'
+                      : 'text-[#475569] hover:text-[#0F172A]'
+                  }`}
+                >
+                  Local Statutory Desk
+                </button>
+              </div>
             </div>
           </Reveal>
 
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-            {servicesData.map((service, idx) => (
-              <Reveal key={service.id} delayMs={(idx % 5) * 60}>
+          <div
+            className={`grid grid-cols-1 gap-6 sm:grid-cols-2 ${
+              serviceTab === 'international'
+                ? 'lg:grid-cols-3 xl:grid-cols-5'
+                : 'lg:grid-cols-4'
+            }`}
+          >
+            {activeServices.map((service, idx) => (
+              <Reveal key={service.id} delayMs={(idx % 5) * 50}>
                 <article className="corporate-card flex h-full flex-col p-6">
-                  <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-slate-200 bg-[#F8FAFC] text-[#0F172A]">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 bg-[#F8FAFC] text-[#0F172A]">
                     <DynamicIcon name={service.icon} className="h-5 w-5" />
                   </div>
-                  <h3 className="mt-5 text-[17.5px] font-bold text-[#111827]">
+                  <h3 className="mt-5 text-[17px] font-bold text-[#111827] leading-snug">
                     {service.title}
                   </h3>
-                  <p className="mt-2.5 flex-1 text-[14px] leading-relaxed text-[#475569]">
+                  <p className="mt-2.5 flex-1 text-[13.5px] leading-relaxed text-[#475569]">
                     {service.shortDescription}
                   </p>
                   <div className="mt-5 pt-4 border-t border-slate-100">
@@ -166,7 +206,7 @@ export function HomePage() {
                       to={`/services#${service.slug}`}
                       className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#059669] transition-colors hover:text-[#0F172A]"
                     >
-                      <span>Read More</span>
+                      <span>Explore Scope</span>
                       <ArrowRight className="h-3.5 w-3.5" />
                     </Link>
                   </div>
@@ -174,41 +214,54 @@ export function HomePage() {
               </Reveal>
             ))}
           </div>
+
+          <div className="mt-10 text-center">
+            <Link
+              to="/services"
+              className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-[#0F172A] hover:text-[#059669] transition-colors"
+            >
+              <span>View All Practice Deliverables</span>
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* 3. WHY CHOOSE US */}
-      <section className="bg-[#F8FAFC] py-20 lg:py-28 border-b border-slate-200">
+      {/* 3. GLOBAL CLIENTS SECTION */}
+      <GlobalClientsSection />
+
+      {/* 4. TRUST SECTION: WHY BUSINESSES CHOOSE CLARIVO CONSULTING */}
+      <section className="bg-white py-24 lg:py-32 border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
-            <div className="mx-auto max-w-2xl text-center mb-14 lg:mb-16">
+            <div className="mx-auto max-w-2xl text-center mb-16">
               <div className="mb-3 inline-flex items-center gap-2">
                 <span className="h-[2px] w-6 bg-[#14B8A6]" />
                 <span className="text-[12.5px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
-                  The Clarivo Standard
+                  Institutional Trust
                 </span>
                 <span className="h-[2px] w-6 bg-[#14B8A6]" />
               </div>
               <h2 className="text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl">
-                Why Choose Clarivo Consulting
+                Why Businesses Choose Clarivo Consulting
               </h2>
               <p className="mt-4 text-[16px] leading-relaxed text-[#475569]">
-                We combine CA-trained regulatory precision with modern digital infrastructure so your financial compliance remains effortless and dependable.
+                Built for corporations, growth-stage firms, and international founders who demand accuracy, discretion, and dependable cross-border execution.
               </p>
             </div>
           </Reveal>
 
           <div className="grid grid-cols-1 gap-7 md:grid-cols-2 lg:grid-cols-3">
             {whyChooseUsData.map((item, idx) => (
-              <Reveal key={item.title} delayMs={(idx % 3) * 80}>
-                <div className="corporate-card h-full p-7">
+              <Reveal key={item.title} delayMs={(idx % 3) * 70}>
+                <div className="corporate-card h-full p-8">
                   <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#0F172A] text-[#14B8A6]">
                     <DynamicIcon name={item.icon} className="h-5 w-5" />
                   </div>
-                  <h3 className="mt-5 text-[18px] font-bold text-[#111827]">
+                  <h3 className="mt-5 text-[18.5px] font-bold text-[#111827]">
                     {item.title}
                   </h3>
-                  <p className="mt-2.5 text-[14.5px] leading-relaxed text-[#475569]">
+                  <p className="mt-3 text-[14.5px] leading-relaxed text-[#475569]">
                     {item.description}
                   </p>
                 </div>
@@ -218,15 +271,15 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 4. ABOUT US */}
-      <section className="bg-white py-20 lg:py-28">
+      {/* 5. ABOUT US */}
+      <section className="bg-[#F8FAFC] py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-start">
             <Reveal className="lg:col-span-6">
               <div className="mb-3 inline-flex items-center gap-2">
                 <span className="h-[2px] w-6 bg-[#14B8A6]" />
                 <span className="text-[12.5px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
-                  About Us
+                  About The Firm
                 </span>
               </div>
               <h2 className="text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl">
@@ -251,9 +304,8 @@ export function HomePage() {
 
             <Reveal className="lg:col-span-6" delayMs={100}>
               <div className="space-y-6">
-                {/* Mission & Vision */}
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-                  <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-6">
+                  <div className="rounded-xl border border-slate-200 bg-white p-6">
                     <div className="flex items-center gap-2.5 text-[#0F172A]">
                       <Target className="h-5 w-5 text-[#059669]" />
                       <h3 className="text-[14px] font-bold uppercase tracking-wider">
@@ -265,7 +317,7 @@ export function HomePage() {
                     </p>
                   </div>
 
-                  <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-6">
+                  <div className="rounded-xl border border-slate-200 bg-white p-6">
                     <div className="flex items-center gap-2.5 text-[#0F172A]">
                       <Compass className="h-5 w-5 text-[#14B8A6]" />
                       <h3 className="text-[14px] font-bold uppercase tracking-wider">
@@ -278,12 +330,11 @@ export function HomePage() {
                   </div>
                 </div>
 
-                {/* Company Values */}
                 <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-7 shadow-[0_4px_20px_-6px_rgba(15,23,42,0.04)]">
                   <div className="flex items-center gap-2.5 border-b border-slate-100 pb-4">
                     <Shield className="h-5 w-5 text-[#0F172A]" />
                     <h3 className="text-[15px] font-bold uppercase tracking-wider text-[#111827]">
-                      Company Values
+                      Institutional Values
                     </h3>
                   </div>
                   <div className="mt-5 flex flex-wrap gap-2.5">
@@ -304,11 +355,11 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 5. STATISTICS SECTION */}
+      {/* 6. STATISTICS SECTION */}
       <StatsCounter />
 
-      {/* 6. INDUSTRIES WE SERVE */}
-      <section className="bg-[#F8FAFC] py-20 lg:py-28 border-b border-slate-200">
+      {/* 7. INDUSTRIES WE SERVE */}
+      <section className="bg-[#F8FAFC] py-24 lg:py-28 border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end mb-14">
@@ -323,14 +374,14 @@ export function HomePage() {
                   Industries We Serve
                 </h2>
                 <p className="mt-4 text-[16px] leading-relaxed text-[#475569]">
-                  Sector-specific taxation, accounting, and regulatory compliance across 14 core segments of the domestic and overseas Pakistani economy.
+                  Specialized accounting, tax compliance, and financial advisory across 14 core domestic and international industries.
                 </p>
               </div>
               <Link
                 to="/industries"
                 className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-[#0F172A] hover:text-[#059669] transition-colors shrink-0"
               >
-                <span>View Industry Advisory</span>
+                <span>Explore Sector Coverage</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
@@ -338,7 +389,7 @@ export function HomePage() {
 
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7">
             {industriesData.map((industry, idx) => (
-              <Reveal key={industry.name} delayMs={(idx % 7) * 40}>
+              <Reveal key={industry.name} delayMs={(idx % 7) * 35}>
                 <Link
                   to="/industries"
                   className="corporate-card flex h-full flex-col items-center justify-center p-5 text-center"
@@ -356,53 +407,14 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 7. MID-PAGE CTA SECTION */}
+      {/* 8. MID-PAGE CTA */}
       <PreFooterCTA variant="mid" />
 
-      {/* 8. MEET OUR EXPERTS */}
+      {/* 9. QUALIFIED ACCOUNTANTS & CONSULTANTS */}
       <ExpertsSection />
 
-      {/* 9. WHY CLIENTS TRUST US */}
-      <section className="bg-[#F8FAFC] py-20 lg:py-28 border-b border-slate-200">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <div className="mx-auto max-w-2xl text-center mb-14">
-              <div className="mb-3 inline-flex items-center gap-2">
-                <span className="h-[2px] w-6 bg-[#14B8A6]" />
-                <span className="text-[12.5px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
-                  Client Assurance
-                </span>
-                <span className="h-[2px] w-6 bg-[#14B8A6]" />
-              </div>
-              <h2 className="text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl">
-                Why Clients Trust Us
-              </h2>
-              <p className="mt-4 text-[16px] leading-relaxed text-[#475569]">
-                Built on accuracy, ethical governance, and dependable response times that safeguard your financial standing.
-              </p>
-            </div>
-          </Reveal>
-
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {trustReasonsData.map((reason, idx) => (
-              <Reveal key={reason.title} delayMs={(idx % 3) * 70}>
-                <div className="flex h-full items-start gap-4 rounded-xl border border-slate-200 bg-white p-6 shadow-[0_4px_20px_-6px_rgba(15,23,42,0.04)]">
-                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-[#059669]" strokeWidth={2} />
-                  <div>
-                    <h3 className="text-[16.5px] font-bold text-[#111827]">{reason.title}</h3>
-                    <p className="mt-1.5 text-[14px] leading-relaxed text-[#475569]">
-                      {reason.description}
-                    </p>
-                  </div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* 10. CLIENT TESTIMONIALS */}
-      <section className="bg-white py-20 lg:py-28 border-b border-slate-200">
+      <section className="bg-white py-24 lg:py-28 border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="mx-auto max-w-2xl text-center mb-12">
@@ -425,15 +437,15 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 11. FAQ PREVIEW */}
-      <section className="bg-[#F8FAFC] py-20 lg:py-28 border-b border-slate-200">
+      {/* 11. FAQ */}
+      <section className="bg-[#F8FAFC] py-24 lg:py-28 border-b border-slate-200">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="text-center mb-12">
               <div className="mb-3 inline-flex items-center gap-2">
                 <span className="h-[2px] w-6 bg-[#14B8A6]" />
                 <span className="text-[12.5px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
-                  Clarity &amp; Guidance
+                  Advisory Clarity
                 </span>
                 <span className="h-[2px] w-6 bg-[#14B8A6]" />
               </div>
@@ -441,7 +453,7 @@ export function HomePage() {
                 Frequently Asked Questions
               </h2>
               <p className="mt-4 text-[16px] text-[#475569]">
-                Direct answers on NTN registration, SECP timelines, freelancer taxation, and remote advisory.
+                Key answers on international remote accounting, Virtual CFO engagements, entity registration, and tax compliance.
               </p>
             </div>
           </Reveal>
@@ -452,8 +464,8 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* 12. INSIGHTS & BLOG PREVIEW */}
-      <section className="bg-white py-20 lg:py-28">
+      {/* 12. INSIGHTS & PUBLICATIONS */}
+      <section className="bg-white py-24 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end mb-14">
@@ -461,18 +473,18 @@ export function HomePage() {
                 <div className="mb-3 inline-flex items-center gap-2">
                   <span className="h-[2px] w-6 bg-[#14B8A6]" />
                   <span className="text-[12.5px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
-                    Knowledge &amp; Briefings
+                    Briefings &amp; Insights
                   </span>
                 </div>
                 <h2 className="text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl">
-                  Tax, FBR &amp; Regulatory Insights
+                  Global Tax, Accounting &amp; Compliance Insights
                 </h2>
               </div>
               <Link
                 to="/blog"
                 className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-[#0F172A] hover:text-[#059669] transition-colors shrink-0"
               >
-                <span>View All Articles</span>
+                <span>View All Briefings</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>

@@ -16,10 +16,10 @@ export function Footer() {
               <BrandLogo variant="light" showTagline />
             </Link>
             <p className="text-[14px] leading-relaxed text-slate-400">
-              Clarivo Consulting delivers institutional-grade tax, accounting, audit support, SECP compliance, and business advisory solutions for individuals, startups, SMEs, and corporations across Pakistan.
+              Clarivo Consulting is an international tax, accounting, financial reporting, and business advisory firm serving organizations locally and across the GCC, UK, USA, and Pakistan.
             </p>
             <p className="text-[12.5px] font-medium text-[#14B8A6]">
-              FBR &amp; SECP Compliance Specialists
+              International &amp; Domestic Practice
             </p>
           </div>
 
@@ -40,8 +40,13 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/experts" className="text-slate-400 transition-colors hover:text-white">
-                  Meet Our Experts
+                <Link to="/consultants" className="text-slate-400 transition-colors hover:text-white">
+                  Accountants &amp; Consultants
+                </Link>
+              </li>
+              <li>
+                <Link to="/global-clients" className="text-slate-400 transition-colors hover:text-white">
+                  Global Clients
                 </Link>
               </li>
               <li>

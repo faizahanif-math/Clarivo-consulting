@@ -7,16 +7,16 @@ export function ExpertsPage() {
   return (
     <>
       <SEOHead
-        title="Meet Our Experts"
-        description="Meet the Clarivo Consulting leadership team: Shamas Choudhary (CA Finalist | Audit & Tax Consultant), Faiza Hanif (Team Leader | Technology & Digital Solutions Specialist), and Laiba Hanif (Data Science & Business Analytics Specialist)."
-        canonicalPath="/experts"
+        title="Qualified Accountants & Consultants"
+        description="Clarivo Consulting brings together Qualified Accounting Professionals, Tax & Compliance Specialists, Technology & Digital Solutions leads, and Business Analytics Specialists."
+        canonicalPath="/consultants"
       />
 
       <PageBanner
-        eyebrow="Leadership & Advisory Team"
-        title="Meet Our Experts"
-        subtitle="Qualified CA Finalist tax and audit leadership supported by dedicated digital operations and business analytics specialists."
-        breadcrumbLabel="Experts"
+        eyebrow="Leadership & Practice Teams"
+        title="Qualified Accountants & Consultants"
+        subtitle="Multidisciplinary accounting, tax compliance, technology, and business analytics professionals delivering institutional-grade advisory locally and internationally."
+        breadcrumbLabel="Accountants & Consultants"
       />
 
       <ExpertsSection showHeading={false} />

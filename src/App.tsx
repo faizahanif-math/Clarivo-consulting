@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { LoadingScreen } from './components/LoadingScreen';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -7,6 +7,7 @@ import { FloatingActions } from './components/FloatingActions';
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { ServicesPage } from './pages/ServicesPage';
+import { GlobalClientsPage } from './pages/GlobalClientsPage';
 import { ExpertsPage } from './pages/ExpertsPage';
 import { IndustriesPage } from './pages/IndustriesPage';
 import { WhyChooseUsPage } from './pages/WhyChooseUsPage';
@@ -43,7 +44,9 @@ export function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/services" element={<ServicesPage />} />
-            <Route path="/experts" element={<ExpertsPage />} />
+            <Route path="/global-clients" element={<GlobalClientsPage />} />
+            <Route path="/consultants" element={<ExpertsPage />} />
+            <Route path="/experts" element={<Navigate to="/consultants" replace />} />
             <Route path="/industries" element={<IndustriesPage />} />
             <Route path="/why-choose-us" element={<WhyChooseUsPage />} />
             <Route path="/testimonials" element={<TestimonialsPage />} />

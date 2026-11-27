@@ -1,5 +1,6 @@
 import { LinkedInIcon } from './LinkedInIcon';
-import { expertsData } from '../data/experts';
+import { DynamicIcon } from './ServiceIcon';
+import { expertsData, practiceDivisions } from '../data/experts';
 import { Reveal } from './Reveal';
 
 interface ExpertsSectionProps {
@@ -12,24 +13,47 @@ export function ExpertsSection({ showHeading = true }: ExpertsSectionProps) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {showHeading && (
           <Reveal>
-            <div className="mx-auto max-w-2xl text-center mb-14 lg:mb-16">
+            <div className="mx-auto max-w-3xl text-center mb-14 lg:mb-16">
               <div className="mb-3 inline-flex items-center gap-2">
                 <span className="h-[2px] w-6 bg-[#14B8A6]" />
                 <span className="text-[12.5px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
-                  Leadership &amp; Specialists
+                  Multidisciplinary Practice
                 </span>
                 <span className="h-[2px] w-6 bg-[#14B8A6]" />
               </div>
               <h2 className="text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl">
-                Meet Our Experts
+                Qualified Accountants &amp; Consultants
               </h2>
-              <p className="mt-4 text-[16px] leading-relaxed text-[#475569]">
-                Our multidisciplinary leadership brings together CA Finalist audit and tax expertise, digital operations leadership, and business analytics to deliver reliable corporate advisory.
+              <p className="mt-4 text-[16.5px] leading-relaxed text-[#475569]">
+                Our firm unites qualified accounting professionals, tax &amp; compliance specialists, digital operations leadership, and business analytics specialists to serve organizations locally and internationally.
               </p>
             </div>
           </Reveal>
         )}
 
+        {/* 4 Functional Practice Designation Pillars */}
+        <Reveal>
+          <div className="mb-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {practiceDivisions.map((division) => (
+              <div
+                key={division.title}
+                className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-6"
+              >
+                <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#0F172A] text-[#14B8A6]">
+                  <DynamicIcon name={division.icon} className="h-5 w-5" />
+                </div>
+                <h3 className="mt-4 text-[15.5px] font-bold text-[#111827]">
+                  {division.title}
+                </h3>
+                <p className="mt-2 text-[13.5px] leading-relaxed text-[#475569]">
+                  {division.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </Reveal>
+
+        {/* Leadership Profiles */}
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           {expertsData.map((expert, idx) => (
             <Reveal key={expert.id} delayMs={idx * 90}>
@@ -62,7 +86,10 @@ export function ExpertsSection({ showHeading = true }: ExpertsSectionProps) {
                 {/* Card Content */}
                 <div className="flex flex-1 flex-col p-7">
                   <div>
-                    <h3 className="text-[20px] font-bold text-[#111827]">{expert.name}</h3>
+                    <p className="text-[11.5px] font-semibold uppercase tracking-wider text-[#64748B]">
+                      {expert.practiceDivision}
+                    </p>
+                    <h3 className="mt-1 text-[20px] font-bold text-[#111827]">{expert.name}</h3>
                     <p className="mt-1 text-[13.5px] font-semibold text-[#0F766E]">
                       {expert.designation}
                     </p>

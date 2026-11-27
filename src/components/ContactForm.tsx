@@ -1,6 +1,6 @@
 import { type FormEvent, useState } from 'react';
 import { CheckCircle2, Lock, MessageCircle } from 'lucide-react';
-import { servicesData } from '../data/services';
+import { internationalServices, statutoryServices } from '../data/services';
 import { siteConfig } from '../data/siteConfig';
 
 interface ContactFormState {
@@ -18,7 +18,7 @@ const initialState: ContactFormState = {
   phoneNumber: '',
   email: '',
   businessName: '',
-  serviceRequired: 'Income Tax',
+  serviceRequired: 'International Bookkeeping',
   message: '',
   honeypot: '',
 };
@@ -198,11 +198,20 @@ export function ContactForm() {
           onChange={(e) => setForm({ ...form, serviceRequired: e.target.value })}
           className={inputBase}
         >
-          {servicesData.map((s) => (
-            <option key={s.id} value={s.title}>
-              {s.title}
-            </option>
-          ))}
+          <optgroup label="International &amp; Outsourced Services">
+            {internationalServices.map((s) => (
+              <option key={s.id} value={s.title}>
+                {s.title}
+              </option>
+            ))}
+          </optgroup>
+          <optgroup label="Local &amp; Statutory Practice">
+            {statutoryServices.map((s) => (
+              <option key={s.id} value={s.title}>
+                {s.title}
+              </option>
+            ))}
+          </optgroup>
         </select>
       </div>
 
