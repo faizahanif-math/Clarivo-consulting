@@ -16,13 +16,24 @@ export function PreFooterCTA({ variant = 'final' }: PreFooterCTAProps) {
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div
-          className={`rounded-2xl p-8 sm:p-12 lg:p-16 ${
+          className={`relative overflow-hidden rounded-2xl p-8 sm:p-12 lg:p-16 ${
             isMid
               ? 'border border-slate-200 bg-white shadow-[0_12px_36px_-14px_rgba(15,23,42,0.08)]'
               : 'border border-slate-800 bg-[#111C33]'
           }`}
         >
-          <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
+          {/* Subtle Architectural Background Accent */}
+          <img
+            src="/images/hero-office.jpg"
+            alt=""
+            aria-hidden="true"
+            loading="lazy"
+            className={`pointer-events-none absolute inset-0 h-full w-full object-cover ${
+              isMid ? 'opacity-[0.04]' : 'opacity-[0.12]'
+            }`}
+          />
+
+          <div className="relative z-10 flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
             <div className="max-w-2xl">
               <div className="mb-3 inline-flex items-center gap-2">
                 <span className="h-[2px] w-6 bg-[#14B8A6]" />
@@ -49,8 +60,8 @@ export function PreFooterCTA({ variant = 'final' }: PreFooterCTAProps) {
                 }`}
               >
                 {isMid
-                  ? 'Book your free consultation today.'
-                  : 'Book a free consultation with our experts today and let Clarivo Consulting help you stay compliant, organized, and focused on growing your business.'}
+                  ? 'Speak with our accounting, tax compliance, and advisory specialists today.'
+                  : 'Book a free consultation with our team today and let Clarivo Consulting keep your organization compliant, structured, and focused on growth.'}
               </p>
             </div>
 
@@ -73,7 +84,7 @@ export function PreFooterCTA({ variant = 'final' }: PreFooterCTAProps) {
               ) : (
                 <Link
                   to="/contact"
-                  className="inline-flex items-center gap-2 rounded-lg border border-slate-600 bg-transparent px-6 py-3.5 text-[14.5px] font-semibold text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-[#0F172A]"
+                  className="inline-flex items-center gap-2 rounded-lg border border-slate-500 bg-transparent px-6 py-3.5 text-[14.5px] font-semibold text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-[#0F172A]"
                 >
                   <span>Contact Us</span>
                 </Link>

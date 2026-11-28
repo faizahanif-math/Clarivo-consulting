@@ -136,16 +136,31 @@ export function ServicesPage() {
       {/* Section 1: International & Outsourced Practice */}
       <section className="bg-[#F8FAFC] py-16 lg:py-24 border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-10 max-w-2xl">
-            <div className="mb-2 inline-flex items-center gap-2">
-              <span className="h-[2px] w-6 bg-[#14B8A6]" />
-              <span className="text-[12px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
-                Global Delivery
-              </span>
+          <div className="mb-12 grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <div className="mb-2 inline-flex items-center gap-2">
+                <span className="h-[2px] w-6 bg-[#14B8A6]" />
+                <span className="text-[12px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
+                  Global Delivery
+                </span>
+              </div>
+              <h2 className="text-2xl font-bold text-[#111827] sm:text-3xl">
+                International Accounting, CFO &amp; Advisory Services
+              </h2>
+              <p className="mt-3 text-[15.5px] leading-relaxed text-[#475569]">
+                Dedicated remote accounting teams, IFRS reporting, and compliance advisory built for cross-border growth across the GCC, UK, USA, and Pakistan.
+              </p>
             </div>
-            <h2 className="text-2xl font-bold text-[#111827] sm:text-3xl">
-              International Accounting, CFO &amp; Advisory Services
-            </h2>
+            <div className="lg:col-span-5">
+              <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+                <img
+                  src="/images/sections/accounting-desk.jpg"
+                  alt="International accounting and financial reporting desk"
+                  loading="lazy"
+                  className="h-48 w-full object-cover"
+                />
+              </div>
+            </div>
           </div>
 
           <div className="space-y-8">

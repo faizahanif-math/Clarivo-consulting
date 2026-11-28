@@ -25,9 +25,29 @@ export function TestimonialsPage() {
 
       <section className="bg-[#F8FAFC] py-16 lg:py-24 border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <TestimonialSlider />
-          </Reveal>
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+            <Reveal className="lg:col-span-5">
+              <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_12px_36px_-14px_rgba(15,23,42,0.1)]">
+                <img
+                  src="/images/sections/business-handshake.jpg"
+                  alt="Long-term client advisory partnership"
+                  loading="lazy"
+                  className="h-72 w-full object-cover"
+                />
+                <div className="border-t border-slate-100 p-5">
+                  <p className="text-[12px] font-semibold uppercase tracking-wider text-[#0F766E]">
+                    Client Trust
+                  </p>
+                  <p className="mt-1 text-[14px] text-[#475569]">
+                    Consistent accuracy and confidential reporting across 8 jurisdictions.
+                  </p>
+                </div>
+              </div>
+            </Reveal>
+            <Reveal className="lg:col-span-7" delayMs={80}>
+              <TestimonialSlider />
+            </Reveal>
+          </div>
 
           <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-3">
             {testimonialsData.map((t, idx) => (

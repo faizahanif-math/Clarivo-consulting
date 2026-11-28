@@ -24,30 +24,38 @@ export function FaqPage() {
       />
 
       <section className="bg-[#F8FAFC] py-16 lg:py-24">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
-            <FaqAccordion items={faqsData} />
-          </Reveal>
-
-          <Reveal delayMs={80}>
-            <div className="mt-10 flex flex-col items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-7 sm:flex-row">
-              <div>
-                <h2 className="text-[18px] font-bold text-[#111827]">
-                  Have a specific regulatory or tax question?
-                </h2>
-                <p className="mt-1 text-[14.5px] text-[#475569]">
-                  Speak directly with our advisory desk for case-specific guidance.
-                </p>
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12">
+            <Reveal className="lg:col-span-5">
+              <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_12px_36px_-14px_rgba(15,23,42,0.1)]">
+                <img
+                  src="/images/sections/financial-planning.jpg"
+                  alt="Financial planning and tax documentation consultation"
+                  loading="lazy"
+                  className="h-64 w-full object-cover"
+                />
+                <div className="border-t border-slate-100 p-6">
+                  <h2 className="text-[18px] font-bold text-[#111827]">
+                    Have a specific regulatory or tax question?
+                  </h2>
+                  <p className="mt-1.5 text-[14px] text-[#475569]">
+                    Speak directly with our advisory desk for case-specific guidance.
+                  </p>
+                  <Link
+                    to="/contact"
+                    className="btn-corporate-primary mt-5 inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-[14px] font-semibold"
+                  >
+                    <span>Ask Our Team</span>
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
               </div>
-              <Link
-                to="/contact"
-                className="btn-corporate-primary inline-flex shrink-0 items-center gap-2 rounded-lg px-5 py-3 text-[14px] font-semibold"
-              >
-                <span>Ask Our Team</span>
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-            </div>
-          </Reveal>
+            </Reveal>
+
+            <Reveal className="lg:col-span-7" delayMs={80}>
+              <FaqAccordion items={faqsData} />
+            </Reveal>
+          </div>
         </div>
       </section>
 

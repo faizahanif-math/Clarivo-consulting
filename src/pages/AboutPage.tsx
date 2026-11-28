@@ -36,8 +36,8 @@ export function AboutPage() {
             <Reveal className="lg:col-span-6" delayMs={80}>
               <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_12px_36px_-14px_rgba(15,23,42,0.1)]">
                 <img
-                  src="/images/hero-office.jpg"
-                  alt="Clarivo Consulting corporate advisory environment"
+                  src="/images/sections/tax-consultation.jpg"
+                  alt="Clarivo Consulting corporate tax and financial advisory meeting"
                   loading="lazy"
                   className="h-72 w-full object-cover sm:h-80"
                 />

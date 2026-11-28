@@ -20,11 +20,12 @@ export function GlobalClientsSection({ showLinkToPage = true }: GlobalClientsSec
       : globalCountriesData.filter((c) => c.region === selectedCode);
 
   return (
-    <section className="bg-[#F8FAFC] py-20 lg:py-28 border-b border-slate-200">
+    <section className="bg-[#F8FAFC] py-24 lg:py-32 border-b border-slate-200">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        {/* Top Visual Banner + Global Intro */}
         <Reveal>
-          <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end mb-12">
-            <div className="max-w-3xl">
+          <div className="mb-14 grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-7">
               <div className="mb-3 inline-flex items-center gap-2">
                 <span className="h-[2px] w-6 bg-[#14B8A6]" />
                 <span className="text-[12.5px] font-semibold uppercase tracking-[0.14em] text-[#0F172A]">
@@ -37,21 +38,41 @@ export function GlobalClientsSection({ showLinkToPage = true }: GlobalClientsSec
               <p className="mt-4 text-[16.5px] leading-relaxed text-[#475569]">
                 {globalClientsIntro}
               </p>
+
+              {showLinkToPage && (
+                <div className="mt-6">
+                  <Link
+                    to="/global-clients"
+                    className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-[#0F172A] hover:text-[#059669] transition-colors"
+                  >
+                    <span>Explore International Client Desk</span>
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
+              )}
             </div>
 
-            {showLinkToPage && (
-              <Link
-                to="/global-clients"
-                className="inline-flex items-center gap-2 text-[14.5px] font-semibold text-[#0F172A] hover:text-[#059669] transition-colors shrink-0"
-              >
-                <span>Global Desk Details</span>
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-            )}
+            <div className="lg:col-span-5">
+              <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_12px_36px_-14px_rgba(15,23,42,0.12)]">
+                <img
+                  src="/images/sections/international-business.jpg"
+                  alt="International financial centers served by Clarivo Consulting"
+                  loading="lazy"
+                  className="h-56 w-full object-cover sm:h-64"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/75 via-transparent to-transparent" />
+                <div className="absolute bottom-4 left-5 right-5 flex items-center justify-between text-white">
+                  <span className="text-[13px] font-semibold">
+                    Pakistan &bull; GCC &bull; UK &bull; USA
+                  </span>
+                  <Globe2 className="h-4.5 w-4.5 text-[#5EEAD4]" />
+                </div>
+              </div>
+            </div>
           </div>
         </Reveal>
 
-        {/* Subtle Interactive Region Filter Bar */}
+        {/* Region Filter Bar */}
         <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 pb-5">
           <div className="flex flex-wrap items-center gap-2">
             {regions.map((region) => {
@@ -82,7 +103,7 @@ export function GlobalClientsSection({ showLinkToPage = true }: GlobalClientsSec
         {/* 8 Country Cards */}
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {visibleCountries.map((country, idx) => (
-            <Reveal key={country.code} delayMs={(idx % 4) * 60}>
+            <Reveal key={country.code} delayMs={(idx % 4) * 50}>
               <article className="corporate-card flex h-full flex-col p-6">
                 <div className="flex items-start justify-between gap-3">
                   <CountryFlag code={country.code} className="h-6 w-9" />

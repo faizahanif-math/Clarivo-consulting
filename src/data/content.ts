@@ -218,71 +218,99 @@ export const industriesData = [
     name: 'Corporate Enterprises',
     focus: 'Consolidated IFRS financial reporting, Virtual CFO oversight, and regulatory compliance consulting.',
     icon: 'Building2' as const,
+    image: '/images/sections/company-registration.jpg',
+    imageAlt: 'Corporate headquarters glass architecture',
   },
   {
     name: 'IT Exporters & SaaS',
-    focus: 'Cross-border revenue accounting, PSEB/export compliance, and multi-currency ledger reconciliation.',
+    focus: 'Cross-border revenue accounting, export compliance, and multi-currency ledger reconciliation.',
     icon: 'Globe' as const,
+    image: '/images/sections/it-exporters.jpg',
+    imageAlt: 'Technology and software export engineering',
   },
   {
     name: 'E-Commerce & Retail',
     focus: 'Payment gateway settlement tracking, inventory accounting, and indirect tax reconciliation.',
     icon: 'ShoppingCart' as const,
+    image: '/images/sections/retail-ecommerce.jpg',
+    imageAlt: 'Modern retail and commerce operations',
   },
   {
     name: 'SMEs & Agencies',
     focus: 'Dedicated remote bookkeeping, monthly financial close, payroll processing, and cash-flow planning.',
     icon: 'Store' as const,
+    image: '/images/sections/digital-accounting.jpg',
+    imageAlt: 'Digital accounting and SME analytics workspace',
   },
   {
     name: 'Manufacturing',
     focus: 'Cost accounting, inventory valuation, and federal/regional sales tax input reconciliation.',
     icon: 'Factory' as const,
+    image: '/images/sections/manufacturing.jpg',
+    imageAlt: 'Modern automated industrial manufacturing facility',
   },
   {
     name: 'Real Estate & Construction',
     focus: 'Project-wise cost tracking, capital gains structuring, and developer financial governance.',
     icon: 'Landmark' as const,
+    image: '/images/sections/real-estate.jpg',
+    imageAlt: 'Commercial real estate towers at sunset',
   },
   {
-    name: 'Healthcare & Education',
+    name: 'Healthcare & Clinics',
     focus: 'Institutional budgeting, payroll compliance, and structured management reporting.',
     icon: 'HeartPulse' as const,
+    image: '/images/sections/healthcare.jpg',
+    imageAlt: 'Modern healthcare practice management',
+  },
+  {
+    name: 'Education & Institutions',
+    focus: 'Institutional accounting, grant & fee ledger governance, and regulatory compliance.',
+    icon: 'GraduationCap' as const,
+    image: '/images/sections/education-campus.jpg',
+    imageAlt: 'Modern university and educational institution architecture',
   },
   {
     name: 'Import & Export',
     focus: 'Trade documentation alignment, customs withholding credits, and multi-currency payables.',
     icon: 'Ship' as const,
+    image: '/images/sections/shipping-trade.jpg',
+    imageAlt: 'International maritime cargo and trade',
   },
   {
     name: 'Overseas Residents & Expats',
     focus: 'Cross-border asset reporting, non-resident compliance, and remote business registration support.',
     icon: 'Plane' as const,
+    image: '/images/sections/international-business.jpg',
+    imageAlt: 'International financial district skyline',
   },
   {
     name: 'Independent Consultants',
     focus: 'Streamlined income tax compliance, bank remittance documentation, and wealth reconciliation.',
     icon: 'Laptop' as const,
+    image: '/images/sections/corporate-workspace.jpg',
+    imageAlt: 'Modern executive consultant workstation',
   },
   {
     name: 'Property & Landlords',
     focus: 'Rental income tax computation, property wealth statements, and compliance filings.',
     icon: 'KeyRound' as const,
+    image: '/images/sections/office-reception.jpg',
+    imageAlt: 'Architectural property and commercial interior',
   },
   {
     name: 'Professional Services',
     focus: 'Partner distribution accounting, time-to-bill analytics, and statutory compliance.',
     icon: 'Briefcase' as const,
+    image: '/images/sections/business-press.jpg',
+    imageAlt: 'Executive financial advisory workspace',
   },
   {
     name: 'Logistics & Supply Chain',
     focus: 'Fleet cost reporting, vendor withholding tax governance, and working capital advisory.',
     icon: 'HardHat' as const,
-  },
-  {
-    name: 'Hospitality & Retail Chains',
-    focus: 'Multi-branch ledger consolidation, POS compliance, and automated payroll workflows.',
-    icon: 'ShoppingBag' as const,
+    image: '/images/sections/accounting-desk.jpg',
+    imageAlt: 'Financial reporting and cost control desk',
   },
 ];
 
@@ -388,6 +416,8 @@ export interface BlogArticle {
   category: Exclude<BlogCategory, 'All'>;
   readTime: string;
   date: string;
+  coverImage: string;
+  coverAlt: string;
   excerpt: string;
   content: string[];
   author: string;
@@ -400,8 +430,10 @@ export const blogArticles: BlogArticle[] = [
     category: 'Accounting Tips',
     readTime: '5 min read',
     date: 'November 2026',
+    coverImage: '/images/sections/digital-accounting.jpg',
+    coverAlt: 'Digital accounting laptop displaying financial metrics',
     excerpt:
-      'How standardized monthly closes, multi-currency reconciliations, and structured chart of accounts keep growing international firms audit-ready.',
+      'How standardized monthly closes, multi-currency reconciliations, and structured ledgers keep growing international firms audit-ready.',
     content: [
       'Operating across multiple currencies and jurisdictions introduces FX translation nuances, payment gateway timing differences, and cross-border tax documentation requirements.',
       'By establishing a disciplined month-end close checklist—covering bank & gateway reconciliations, accruals, intercompany balances, and supporting schedules—leadership teams maintain accurate IFRS-aligned reporting year-round.',
@@ -415,6 +447,8 @@ export const blogArticles: BlogArticle[] = [
     category: 'Tax Updates',
     readTime: '4 min read',
     date: 'November 2026',
+    coverImage: '/images/sections/accounting-desk.jpg',
+    coverAlt: 'Tax compliance calculation workspace with charts and laptop',
     excerpt:
       'Understanding how timely income tax filing protects enterprises and individuals from elevated withholding tax deductions.',
     content: [
@@ -430,6 +464,8 @@ export const blogArticles: BlogArticle[] = [
     category: 'FBR News',
     readTime: '5 min read',
     date: 'November 2026',
+    coverImage: '/images/sections/it-exporters.jpg',
+    coverAlt: 'International software and IT export operations',
     excerpt:
       'Essential Proceeds Realization Certificates (PRCs), export agreements, and statutory reporting controls for international service providers.',
     content: [
@@ -444,6 +480,8 @@ export const blogArticles: BlogArticle[] = [
     category: 'Business Growth',
     readTime: '5 min read',
     date: 'October 2026',
+    coverImage: '/images/sections/business-growth.jpg',
+    coverAlt: 'Financial growth analytics and forecasting dashboard',
     excerpt:
       'Moving beyond historical bookkeeping to 13-week cash-flow forecasting, unit margin intelligence, and board-ready financial governance.',
     content: [
@@ -458,6 +496,8 @@ export const blogArticles: BlogArticle[] = [
     category: 'Company Registration',
     readTime: '6 min read',
     date: 'October 2026',
+    coverImage: '/images/sections/company-registration.jpg',
+    coverAlt: 'Modern corporate architecture representing company incorporation',
     excerpt:
       'Evaluating liability protection, shareholder governance, banking readiness, and ongoing statutory compliance before incorporating.',
     content: [
@@ -472,6 +512,8 @@ export const blogArticles: BlogArticle[] = [
     category: 'Compliance',
     readTime: '4 min read',
     date: 'September 2026',
+    coverImage: '/images/sections/audit-governance.jpg',
+    coverAlt: 'Corporate governance and audit signing pen',
     excerpt:
       'A practical framework for tracking annual corporate returns, statutory registers, and external audit timelines.',
     content: [

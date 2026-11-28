@@ -10,14 +10,14 @@ export function ContactPage() {
     <>
       <SEOHead
         title="Contact Us"
-        description="Contact Clarivo Consulting at 0339-4900149 or 0329-8898834 via phone, WhatsApp, or our secure contact form for tax, accounting, and SECP compliance services."
+        description="Contact Clarivo Consulting at 0339-4900149 or 0329-8898834 via phone, WhatsApp, or our secure contact form for local and international tax, accounting, and compliance advisory."
         canonicalPath="/contact"
       />
 
       <PageBanner
         eyebrow="Get In Touch"
         title="Contact Clarivo Consulting"
-        subtitle="Speak directly with our tax, audit, and corporate advisory team for online or physical consultations across Pakistan."
+        subtitle="Connect with our tax, accounting, and international corporate advisory desk for remote or physical appointments."
         breadcrumbLabel="Contact"
       />
 
@@ -80,7 +80,7 @@ export function ContactPage() {
               </div>
             </Reveal>
 
-            {/* Card 2: Email Card (Placeholder — easy to update in siteConfig.ts) */}
+            {/* Card 2: Corporate Email Card */}
             <Reveal delayMs={70}>
               <div className="corporate-card flex h-full flex-col p-7">
                 <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#0F172A] text-[#14B8A6]">
@@ -90,7 +90,7 @@ export function ContactPage() {
                   Email Correspondence
                 </h2>
                 <p className="mt-1.5 text-[14px] text-[#64748B]">
-                  Send documents, FBR notices, or engagement inquiries.
+                  Send financial documents, notices, or engagement inquiries.
                 </p>
 
                 <div className="mt-5 space-y-3 text-[14px]">
@@ -133,7 +133,7 @@ export function ContactPage() {
               </div>
             </Reveal>
 
-            {/* Card 3: Office Address Card (Placeholder — easy to update in siteConfig.ts) */}
+            {/* Card 3: Office Address Card */}
             <Reveal delayMs={140}>
               <div className="corporate-card flex h-full flex-col p-7 md:col-span-2 lg:col-span-1">
                 <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#0F172A] text-[#14B8A6]">
@@ -143,7 +143,7 @@ export function ContactPage() {
                   Office Address &amp; Hours
                 </h2>
                 <p className="mt-1.5 text-[14px] text-[#64748B]">
-                  Physical appointments and nationwide online consulting.
+                  Physical appointments and international remote consulting.
                 </p>
 
                 <div className="mt-5 space-y-4 text-[14px] text-[#475569]">
@@ -170,49 +170,70 @@ export function ContactPage() {
             </Reveal>
           </div>
 
-          {/* Contact Form & Google Maps Section */}
+          {/* Contact Form & Modern Office Reception Visual + Map */}
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
             <Reveal className="lg:col-span-7">
               <div className="rounded-2xl border border-slate-200 bg-white p-7 sm:p-10 shadow-[0_6px_24px_-10px_rgba(15,23,42,0.06)]">
                 <h2 className="text-2xl font-bold text-[#111827]">Send Us a Message</h2>
                 <p className="mt-2 mb-7 text-[15px] text-[#475569]">
-                  Complete the inquiry form below and an advisor will follow up with you promptly.
+                  Complete the inquiry form below and our advisory desk will respond promptly.
                 </p>
                 <ContactForm />
               </div>
             </Reveal>
 
-            {/* Google Maps Reserved Space */}
-            <Reveal className="lg:col-span-5" delayMs={80}>
+            {/* Right Side: Modern Office Reception Image + Google Maps Embed Space */}
+            <Reveal className="lg:col-span-5 space-y-7" delayMs={80}>
+              <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_6px_24px_-10px_rgba(15,23,42,0.06)]">
+                <img
+                  src="/images/sections/office-reception.jpg"
+                  alt="Clarivo Consulting modern corporate office reception"
+                  loading="lazy"
+                  className="h-64 w-full object-cover sm:h-72"
+                />
+                <div className="border-t border-slate-100 p-6">
+                  <p className="text-[12px] font-semibold uppercase tracking-wider text-[#0F766E]">
+                    Client Reception &amp; Advisory Desk
+                  </p>
+                  <p className="mt-1.5 text-[14.5px] leading-relaxed text-[#475569]">
+                    Confidential document intake, remote onboarding, and scheduled executive consultations.
+                  </p>
+                </div>
+              </div>
+
               <div className="rounded-2xl border border-slate-200 bg-white p-7 shadow-[0_6px_24px_-10px_rgba(15,23,42,0.06)]">
-                <h2 className="text-xl font-bold text-[#111827]">Office Location Map</h2>
-                <p className="mt-1.5 text-[14px] text-[#64748B]">
+                <h2 className="text-lg font-bold text-[#111827]">Office Location Map</h2>
+                <p className="mt-1 text-[13.5px] text-[#64748B]">
                   Reserved space for embedding your verified Google Maps office pin.
                 </p>
 
-                <div className="mt-5 overflow-hidden rounded-xl border border-slate-200 bg-[#F8FAFC]">
+                <div className="mt-4 overflow-hidden rounded-xl border border-slate-200 bg-[#F8FAFC]">
                   {siteConfig.officeAddress.googleMapsEmbedUrl ? (
                     <iframe
                       title="Clarivo Consulting Office Location"
                       src={siteConfig.officeAddress.googleMapsEmbedUrl}
-                      className="h-80 w-full border-0"
+                      className="h-60 w-full border-0"
                       loading="lazy"
                       referrerPolicy="no-referrer-when-downgrade"
                     />
                   ) : (
-                    <div className="flex h-80 flex-col items-center justify-center p-6 text-center">
-                      <div className="flex h-12 w-12 items-center justify-center rounded-full border border-slate-200 bg-white text-[#0F172A] shadow-sm">
+                    <div className="flex h-56 flex-col items-center justify-center p-6 text-center">
+                      <div className="flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white text-[#0F172A] shadow-xs">
                         <MapPin className="h-5 w-5 text-[#14B8A6]" />
                       </div>
-                      <p className="mt-4 text-[15px] font-semibold text-[#111827]">
+                      <p className="mt-3 text-[14.5px] font-semibold text-[#111827]">
                         Google Maps Embed Ready
                       </p>
-                      <p className="mt-1.5 max-w-xs text-[13.5px] leading-relaxed text-[#64748B]">
-                        Add your Google Maps embed URL in{' '}
-                        <code className="rounded bg-slate-200/70 px-1.5 py-0.5 text-[12px] text-[#0F172A]">
-                          siteConfig.officeAddress.googleMapsEmbedUrl
+                      <p className="mt-1 max-w-xs text-[13px] leading-relaxed text-[#64748B]">
+                        Set{' '}
+                        <code className="rounded bg-slate-200/70 px-1.5 py-0.5 text-[11.5px] text-[#0F172A]">
+                          googleMapsEmbedUrl
                         </code>{' '}
-                        to display your interactive map here.
+                        in{' '}
+                        <code className="rounded bg-slate-200/70 px-1.5 py-0.5 text-[11.5px] text-[#0F172A]">
+                          siteConfig.ts
+                        </code>{' '}
+                        to display your live map.
                       </p>
                     </div>
                   )}
